@@ -1,0 +1,14 @@
+{
+  "kospi": {
+    "stage": "source",
+    "error_type": "ValueError",
+    "error": "Invalid OHLC in model input; refusing to silently use an older row: [{\"date\": \"2026-12-04\", \"open\": \"5619.5098\", \"close\": \"0.0\", \"high\": \"5682.5498\", \"low\": \"5226.8701\"}]",
+    "failed_at": "2026-12-05T02:56:02.592300Z"
+  },
+  "sensex": {
+    "stage": "source",
+    "error_type": "ValueError",
+    "error": "Invalid model window for sensex: ['not_a_session']",
+    "failed_at": "2026-12-05T02:56:03.667896Z"
+  }
+}
