@@ -1,10 +1,10 @@
 {
-  "run_id": "2026-12-05T02-55-42Z",
-  "updated_at": "2026-12-05 02:55 UTC",
+  "run_id": "2026-12-05T11-29-52Z",
+  "updated_at": "2026-12-05 11:29 UTC",
   "model_version": "Continuous 22% + Discrete 78% · Seeds 2337 / 5337",
   "threshold": 0.52713369,
-  "generation_started_at": "2026-12-05T02:55:42.276760Z",
-  "generated_at": "2026-12-05T02:56:05.959316Z",
+  "generation_started_at": "2026-12-05T11:29:52.091418Z",
+  "generated_at": "2026-12-05T11:30:15.349141Z",
   "markets": [
     {
       "id": "sp500",
@@ -160,7 +160,7 @@
           "low": 7269.2002
         }
       ],
-      "source_received_at": "2026-12-05T02:55:45.685272Z",
+      "source_received_at": "2026-12-05T11:29:53.994890Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -318,7 +318,7 @@
           "low": 50641.4492
         }
       ],
-      "source_received_at": "2026-12-05T02:55:46.053870Z",
+      "source_received_at": "2026-12-05T11:29:54.352049Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -476,7 +476,7 @@
           "low": 25683.29
         }
       ],
-      "source_received_at": "2026-12-05T02:55:47.817243Z",
+      "source_received_at": "2026-12-05T11:29:55.465521Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -634,7 +634,7 @@
           "low": 10914.08
         }
       ],
-      "source_received_at": "2026-12-05T02:55:50.550383Z",
+      "source_received_at": "2026-12-05T11:29:56.678348Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -792,7 +792,7 @@
           "low": 8344.61
         }
       ],
-      "source_received_at": "2026-12-05T02:55:51.524111Z",
+      "source_received_at": "2026-12-05T11:29:58.828637Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -950,7 +950,7 @@
           "low": 59748.54
         }
       ],
-      "source_received_at": "2026-12-05T02:55:53.061051Z",
+      "source_received_at": "2026-12-05T11:30:00.935680Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -1108,7 +1108,7 @@
           "low": 22223.08
         }
       ],
-      "source_received_at": "2026-12-05T02:55:53.608205Z",
+      "source_received_at": "2026-12-05T11:30:01.486070Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -1266,7 +1266,7 @@
           "low": 3607.62
         }
       ],
-      "source_received_at": "2026-12-05T02:55:54.194343Z",
+      "source_received_at": "2026-12-05T11:30:02.167016Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -1424,7 +1424,7 @@
           "low": 3992.687
         }
       ],
-      "source_received_at": "2026-12-05T02:55:54.383474Z",
+      "source_received_at": "2026-12-05T11:30:02.582383Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -1582,7 +1582,7 @@
           "low": 24063.1328
         }
       ],
-      "source_received_at": "2026-12-05T02:55:54.625326Z",
+      "source_received_at": "2026-12-05T11:30:02.825079Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -1740,7 +1740,7 @@
           "low": 6175.57
         }
       ],
-      "source_received_at": "2026-12-05T02:55:55.706087Z",
+      "source_received_at": "2026-12-05T11:30:03.891232Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -1898,7 +1898,7 @@
           "low": 35409.99
         }
       ],
-      "source_received_at": "2026-12-05T02:55:57.524508Z",
+      "source_received_at": "2026-12-05T11:30:06.125100Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -2056,7 +2056,165 @@
           "low": 170157.79
         }
       ],
-      "source_received_at": "2026-12-05T02:55:58.517626Z",
+      "source_received_at": "2026-12-05T11:30:07.981941Z",
+      "is_final": null,
+      "quality_issues": []
+    },
+    {
+      "id": "kospi",
+      "name": "KOSPI",
+      "region": "South Korea",
+      "data_date": "2026-12-04",
+      "fused_risk": 0.8033930481283422,
+      "continuous_risk": 0.14685828877005347,
+      "discrete_risk": 0.9885695187165775,
+      "predicted_price_ratio": 1.0034867525100708,
+      "discrete_downside_probability": 0.3665262758731842,
+      "signal": true,
+      "status": "experimental",
+      "candles": [
+        {
+          "date": "2026-11-09",
+          "open": 5034.2,
+          "close": 5018.85,
+          "high": 5172.94,
+          "low": 4990.66
+        },
+        {
+          "date": "2026-11-10",
+          "open": 5247.22,
+          "close": 5239.13,
+          "high": 5300.92,
+          "low": 5174.55
+        },
+        {
+          "date": "2026-11-11",
+          "open": 5209.71,
+          "close": 5375.36,
+          "high": 5377.99,
+          "low": 5207.44
+        },
+        {
+          "date": "2026-11-12",
+          "open": 5385.94,
+          "close": 5342.73,
+          "high": 5458.84,
+          "low": 5293.05
+        },
+        {
+          "date": "2026-11-13",
+          "open": 5452.41,
+          "close": 5290.53,
+          "high": 5504.44,
+          "low": 5259.09
+        },
+        {
+          "date": "2026-11-16",
+          "open": 5305.4,
+          "close": 5100.5,
+          "high": 5327.99,
+          "low": 5069.83
+        },
+        {
+          "date": "2026-11-17",
+          "open": 5008.09,
+          "close": 4968.48,
+          "high": 5084.06,
+          "low": 4957.0
+        },
+        {
+          "date": "2026-11-18",
+          "open": 5098.82,
+          "close": 5067.44,
+          "high": 5133.14,
+          "low": 4943.17
+        },
+        {
+          "date": "2026-11-19",
+          "open": 5090.04,
+          "close": 5137.89,
+          "high": 5137.89,
+          "low": 4963.61
+        },
+        {
+          "date": "2026-11-20",
+          "open": 4928.51,
+          "close": 4869.96,
+          "high": 4971.31,
+          "low": 4831.69
+        },
+        {
+          "date": "2026-11-23",
+          "open": 4734.9,
+          "close": 4708.54,
+          "high": 4759.88,
+          "low": 4586.8
+        },
+        {
+          "date": "2026-11-24",
+          "open": 4880.16,
+          "close": 5006.03,
+          "high": 5065.74,
+          "low": 4880.16
+        },
+        {
+          "date": "2026-11-25",
+          "open": 4809.0,
+          "close": 4697.51,
+          "high": 4823.36,
+          "low": 4672.55
+        },
+        {
+          "date": "2026-11-26",
+          "open": 4745.1,
+          "close": 4711.21,
+          "high": 4817.77,
+          "low": 4704.65
+        },
+        {
+          "date": "2026-11-27",
+          "open": 4728.8,
+          "close": 4915.68,
+          "high": 4922.94,
+          "low": 4682.43
+        },
+        {
+          "date": "2026-11-30",
+          "open": 5012.8701,
+          "close": 5221.1699,
+          "high": 5221.1699,
+          "low": 5012.8701
+        },
+        {
+          "date": "2026-12-01",
+          "open": 5275.3999,
+          "close": 5284.5801,
+          "high": 5393.0601,
+          "low": 5220.5498
+        },
+        {
+          "date": "2026-12-02",
+          "open": 5383.1699,
+          "close": 5348.8599,
+          "high": 5461.1001,
+          "low": 5307.9102
+        },
+        {
+          "date": "2026-12-03",
+          "open": 5355.54,
+          "close": 5518.27,
+          "high": 5548.02,
+          "low": 5351.8198
+        },
+        {
+          "date": "2026-12-04",
+          "open": 5619.5098,
+          "close": 5241.5498,
+          "high": 5682.5498,
+          "low": 5226.8701
+        }
+      ],
+      "source_received_at": "2026-12-05T11:30:09.843502Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -2214,16 +2372,12 @@
           "low": 9121.6
         }
       ],
-      "source_received_at": "2026-12-05T02:56:04.555018Z",
+      "source_received_at": "2026-12-05T11:30:14.071255Z",
       "is_final": null,
       "quality_issues": []
     }
   ],
   "unavailable_markets": [
-    {
-      "id": "kospi",
-      "reason": "source_unavailable"
-    },
     {
       "id": "sensex",
       "reason": "source_unavailable"
@@ -2279,8 +2433,8 @@
     ],
     "path_comparison": {
       "schema_version": 1,
-      "source_run_id": "2026-12-05T02-55-42Z",
-      "generated_at": "2026-12-05T02:56:14.195420Z",
+      "source_run_id": "2026-12-05T11-29-52Z",
+      "generated_at": "2026-12-05T11:30:24.906010Z",
       "event": "next_session_return_lt_minus_0_01",
       "is_prospective": false,
       "method": "latest_per_input_session_next_exchange_close",
