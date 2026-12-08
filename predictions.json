@@ -1,10 +1,10 @@
 {
-  "run_id": "2026-12-08T07-07-46Z",
-  "updated_at": "2026-12-08 07:07 UTC",
+  "run_id": "2026-12-08T13-56-36Z",
+  "updated_at": "2026-12-08 13:56 UTC",
   "model_version": "Continuous 22% + Discrete 78% · Seeds 2337 / 5337",
   "threshold": 0.52713369,
-  "generation_started_at": "2026-12-08T07:07:46.443310Z",
-  "generated_at": "2026-12-08T07:08:08.937848Z",
+  "generation_started_at": "2026-12-08T13:56:36.995953Z",
+  "generated_at": "2026-12-08T13:56:59.548020Z",
   "markets": [
     {
       "id": "sp500",
@@ -14,8 +14,8 @@
       "fused_risk": 0.693942513368984,
       "continuous_risk": 0.6850267379679145,
       "discrete_risk": 0.6964572192513369,
-      "predicted_price_ratio": 0.9987649321556091,
-      "discrete_downside_probability": 0.1576167345046997,
+      "predicted_price_ratio": 0.9987648725509644,
+      "discrete_downside_probability": 0.15761667490005493,
       "signal": true,
       "status": "formal",
       "candles": [
@@ -160,7 +160,7 @@
           "low": 7200.6699
         }
       ],
-      "source_received_at": "2026-12-08T07:07:49.002809Z",
+      "source_received_at": "2026-12-08T13:56:39.168452Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -172,8 +172,8 @@
       "fused_risk": 0.6412540106951872,
       "continuous_risk": 0.14478609625668448,
       "discrete_risk": 0.781283422459893,
-      "predicted_price_ratio": 1.0035051107406616,
-      "discrete_downside_probability": 0.17726489901542664,
+      "predicted_price_ratio": 1.003504991531372,
+      "discrete_downside_probability": 0.17726486921310425,
       "signal": true,
       "status": "formal",
       "candles": [
@@ -318,7 +318,7 @@
           "low": 50322.2109
         }
       ],
-      "source_received_at": "2026-12-08T07:07:49.342231Z",
+      "source_received_at": "2026-12-08T13:56:39.431050Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -327,11 +327,11 @@
       "name": "DAX 30",
       "region": "Germany",
       "data_date": "2026-12-07",
-      "fused_risk": 0.09879545454545455,
-      "continuous_risk": 0.15140374331550802,
-      "discrete_risk": 0.0839572192513369,
-      "predicted_price_ratio": 1.0034592151641846,
-      "discrete_downside_probability": 0.049694858491420746,
+      "fused_risk": 0.09768582887700535,
+      "continuous_risk": 0.15133689839572192,
+      "discrete_risk": 0.08255347593582887,
+      "predicted_price_ratio": 1.0034594535827637,
+      "discrete_downside_probability": 0.049694836139678955,
       "signal": false,
       "status": "formal",
       "candles": [
@@ -476,7 +476,7 @@
           "low": 25781.76
         }
       ],
-      "source_received_at": "2026-12-08T07:07:51.351344Z",
+      "source_received_at": "2026-12-08T13:56:40.564804Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -488,8 +488,8 @@
       "fused_risk": 0.10725802139037433,
       "continuous_risk": 0.2839572192513369,
       "discrete_risk": 0.057419786096256684,
-      "predicted_price_ratio": 1.0024633407592773,
-      "discrete_downside_probability": 0.04597526788711548,
+      "predicted_price_ratio": 1.0024632215499878,
+      "discrete_downside_probability": 0.04597526416182518,
       "signal": false,
       "status": "formal",
       "candles": [
@@ -634,7 +634,7 @@
           "low": 10956.09
         }
       ],
-      "source_received_at": "2026-12-08T07:07:53.212605Z",
+      "source_received_at": "2026-12-08T13:56:41.768995Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -646,8 +646,8 @@
       "fused_risk": 0.39112299465240646,
       "continuous_risk": 0.27954545454545454,
       "discrete_risk": 0.42259358288770055,
-      "predicted_price_ratio": 1.0024887323379517,
-      "discrete_downside_probability": 0.10709713399410248,
+      "predicted_price_ratio": 1.0024889707565308,
+      "discrete_downside_probability": 0.1070970967411995,
       "signal": false,
       "status": "formal",
       "candles": [
@@ -792,7 +792,7 @@
           "low": 8333.89
         }
       ],
-      "source_received_at": "2026-12-08T07:07:54.206181Z",
+      "source_received_at": "2026-12-08T13:56:42.729131Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -805,7 +805,7 @@
       "continuous_risk": 0.08830213903743316,
       "discrete_risk": 0.938903743315508,
       "predicted_price_ratio": 1.0038974285125732,
-      "discrete_downside_probability": 0.2553664743900299,
+      "discrete_downside_probability": 0.2553662955760956,
       "signal": true,
       "status": "formal",
       "candles": [
@@ -916,41 +916,41 @@
         },
         {
           "date": "2026-12-02",
-          "open": 60683.6484,
-          "close": 60632.7305,
-          "high": 61764.4688,
-          "low": 60557.9609
+          "open": 60683.65,
+          "close": 60632.73,
+          "high": 61764.47,
+          "low": 60557.96
         },
         {
           "date": "2026-12-03",
-          "open": 60832.8984,
-          "close": 61609.8984,
-          "high": 61773.0117,
-          "low": 60704.1211
+          "open": 60832.9,
+          "close": 61609.9,
+          "high": 61773.01,
+          "low": 60704.12
         },
         {
           "date": "2026-12-04",
-          "open": 61662.6602,
-          "close": 59944.7305,
-          "high": 62157.8398,
-          "low": 59748.5391
+          "open": 61662.66,
+          "close": 59944.73,
+          "high": 62157.84,
+          "low": 59748.54
         },
         {
           "date": "2026-12-07",
-          "open": 60407.2305,
-          "close": 59623.3594,
-          "high": 60737.5703,
-          "low": 59328.7617
+          "open": 60407.23,
+          "close": 59623.36,
+          "high": 60737.57,
+          "low": 59328.76
         },
         {
           "date": "2026-12-08",
-          "open": 59080.7813,
-          "close": 60012.3281,
-          "high": 60012.3281,
-          "low": 58608.6992
+          "open": 59080.78,
+          "close": 60012.33,
+          "high": 60012.33,
+          "low": 58608.7
         }
       ],
-      "source_received_at": "2026-12-08T07:07:55.363933Z",
+      "source_received_at": "2026-12-08T13:56:44.570866Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -963,7 +963,7 @@
       "continuous_risk": 0.6445855614973262,
       "discrete_risk": 0.7098262032085562,
       "predicted_price_ratio": 0.9988282918930054,
-      "discrete_downside_probability": 0.16031913459300995,
+      "discrete_downside_probability": 0.16031917929649353,
       "signal": true,
       "status": "formal",
       "candles": [
@@ -1108,7 +1108,7 @@
           "low": 22206.53
         }
       ],
-      "source_received_at": "2026-12-08T07:07:55.906899Z",
+      "source_received_at": "2026-12-08T13:56:45.085729Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -1116,22 +1116,15 @@
       "id": "sse50",
       "name": "Shanghai Composite",
       "region": "Mainland China",
-      "data_date": "2026-12-07",
-      "fused_risk": 0.7232967914438503,
-      "continuous_risk": 0.1610294117647059,
-      "discrete_risk": 0.8818850267379679,
-      "predicted_price_ratio": 1.0033979415893555,
-      "discrete_downside_probability": 0.21275612711906433,
+      "data_date": "2026-12-08",
+      "fused_risk": 0.59473128342246,
+      "continuous_risk": 0.014371657754010695,
+      "discrete_risk": 0.7584224598930481,
+      "predicted_price_ratio": 1.0051358938217163,
+      "discrete_downside_probability": 0.1713438779115677,
       "signal": true,
       "status": "formal",
       "candles": [
-        {
-          "date": "2026-11-10",
-          "open": 3682.037,
-          "close": 3663.724,
-          "high": 3683.726,
-          "low": 3660.717
-        },
         {
           "date": "2026-11-11",
           "open": 3655.656,
@@ -1264,9 +1257,16 @@
           "close": 3600.621,
           "high": 3622.399,
           "low": 3577.999
+        },
+        {
+          "date": "2026-12-08",
+          "open": 3600.099,
+          "close": 3639.595,
+          "high": 3644.407,
+          "low": 3583.173
         }
       ],
-      "source_received_at": "2026-12-08T07:07:56.200841Z",
+      "source_received_at": "2026-12-08T13:56:45.333485Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -1274,22 +1274,15 @@
       "id": "hs300",
       "name": "CSI 300",
       "region": "Mainland China",
-      "data_date": "2026-12-07",
-      "fused_risk": 0.8050106951871658,
-      "continuous_risk": 0.5608957219251337,
-      "discrete_risk": 0.8738636363636364,
-      "predicted_price_ratio": 0.9994770288467407,
-      "discrete_downside_probability": 0.20988205075263977,
+      "data_date": "2026-12-08",
+      "fused_risk": 0.7261510695187166,
+      "continuous_risk": 0.14224598930481283,
+      "discrete_risk": 0.8908422459893048,
+      "predicted_price_ratio": 1.0035226345062256,
+      "discrete_downside_probability": 0.21725879609584808,
       "signal": true,
       "status": "formal",
       "candles": [
-        {
-          "date": "2026-11-10",
-          "open": 4089.052,
-          "close": 4059.111,
-          "high": 4090.379,
-          "low": 4054.65
-        },
         {
           "date": "2026-11-11",
           "open": 4049.429,
@@ -1422,9 +1415,16 @@
           "close": 3994.11,
           "high": 4007.484,
           "low": 3968.618
+        },
+        {
+          "date": "2026-12-08",
+          "open": 3994.348,
+          "close": 4013.843,
+          "high": 4025.915,
+          "low": 3969.472
         }
       ],
-      "source_received_at": "2026-12-08T07:07:56.375235Z",
+      "source_received_at": "2026-12-08T13:56:45.687972Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -1436,7 +1436,7 @@
       "fused_risk": 0.8208368983957219,
       "continuous_risk": 0.5223930481283422,
       "discrete_risk": 0.9050133689839572,
-      "predicted_price_ratio": 0.9998201131820679,
+      "predicted_price_ratio": 0.9998202323913574,
       "discrete_downside_probability": 0.2263677567243576,
       "signal": true,
       "status": "formal",
@@ -1582,7 +1582,7 @@
           "low": 23720.2949
         }
       ],
-      "source_received_at": "2026-12-08T07:07:56.613495Z",
+      "source_received_at": "2026-12-08T13:56:45.864196Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -1591,10 +1591,10 @@
       "name": "EURO STOXX 50",
       "region": "Eurozone",
       "data_date": "2026-12-07",
-      "fused_risk": 0.30257486631016045,
-      "continuous_risk": 0.16524064171122996,
+      "fused_risk": 0.30256016042780753,
+      "continuous_risk": 0.16517379679144384,
       "discrete_risk": 0.3413101604278075,
-      "predicted_price_ratio": 1.0033715963363647,
+      "predicted_price_ratio": 1.0033717155456543,
       "discrete_downside_probability": 0.09980428963899612,
       "signal": false,
       "status": "experimental",
@@ -1740,7 +1740,7 @@
           "low": 6179.84
         }
       ],
-      "source_received_at": "2026-12-08T07:07:57.508987Z",
+      "source_received_at": "2026-12-08T13:56:47.638519Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -1752,7 +1752,7 @@
       "fused_risk": 0.5075895721925133,
       "continuous_risk": 0.05955882352941176,
       "discrete_risk": 0.6339572192513369,
-      "predicted_price_ratio": 1.0041712522506714,
+      "predicted_price_ratio": 1.004171371459961,
       "discrete_downside_probability": 0.1455002874135971,
       "signal": false,
       "status": "experimental",
@@ -1898,7 +1898,7 @@
           "low": 35230.52
         }
       ],
-      "source_received_at": "2026-12-08T07:07:58.674006Z",
+      "source_received_at": "2026-12-08T13:56:51.046072Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -1910,8 +1910,8 @@
       "fused_risk": 0.7646978609625669,
       "continuous_risk": 0.06624331550802139,
       "discrete_risk": 0.9616978609625668,
-      "predicted_price_ratio": 1.0041004419326782,
-      "discrete_downside_probability": 0.28778576850891113,
+      "predicted_price_ratio": 1.0041003227233887,
+      "discrete_downside_probability": 0.28778573870658875,
       "signal": true,
       "status": "experimental",
       "candles": [
@@ -2056,7 +2056,7 @@
           "low": 168363.23
         }
       ],
-      "source_received_at": "2026-12-08T07:08:00.948586Z",
+      "source_received_at": "2026-12-08T13:56:52.013681Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -2065,11 +2065,11 @@
       "name": "KOSPI",
       "region": "South Korea",
       "data_date": "2026-12-08",
-      "fused_risk": 0.7536550802139037,
-      "continuous_risk": 0.005147058823529412,
-      "discrete_risk": 0.9647727272727272,
-      "predicted_price_ratio": 1.005900263786316,
-      "discrete_downside_probability": 0.2931903600692749,
+      "fused_risk": 0.7259211229946524,
+      "continuous_risk": 0.006350267379679145,
+      "discrete_risk": 0.9288770053475935,
+      "predicted_price_ratio": 1.0057642459869385,
+      "discrete_downside_probability": 0.24573056399822235,
       "signal": true,
       "status": "experimental",
       "candles": [
@@ -2209,12 +2209,170 @@
         {
           "date": "2026-12-08",
           "open": 5113.6401,
-          "close": 5307.7002,
-          "high": 5309.9199,
+          "close": 5328.4102,
+          "high": 5328.4102,
           "low": 5105.98
         }
       ],
-      "source_received_at": "2026-12-08T07:08:03.225598Z",
+      "source_received_at": "2026-12-08T13:56:53.938141Z",
+      "is_final": null,
+      "quality_issues": []
+    },
+    {
+      "id": "sensex",
+      "name": "SENSEX",
+      "region": "India",
+      "data_date": "2026-12-08",
+      "fused_risk": 0.277355614973262,
+      "continuous_risk": 0.5037433155080214,
+      "discrete_risk": 0.21350267379679144,
+      "predicted_price_ratio": 1.0000418424606323,
+      "discrete_downside_probability": 0.07141544669866562,
+      "signal": false,
+      "status": "experimental",
+      "candles": [
+        {
+          "date": "2026-11-09",
+          "open": 81327.29,
+          "close": 81106.65,
+          "high": 81339.41,
+          "low": 80519.31
+        },
+        {
+          "date": "2026-11-11",
+          "open": 82248.68,
+          "close": 81879.4,
+          "high": 82520.4,
+          "low": 81417.39
+        },
+        {
+          "date": "2026-11-12",
+          "open": 81762.27,
+          "close": 81911.01,
+          "high": 82325.61,
+          "low": 81576.15
+        },
+        {
+          "date": "2026-11-13",
+          "open": 81833.78,
+          "close": 81592.45,
+          "high": 81879.51,
+          "low": 81288.75
+        },
+        {
+          "date": "2026-11-16",
+          "open": 81810.98,
+          "close": 82104.79,
+          "high": 82311.65,
+          "low": 81762.82
+        },
+        {
+          "date": "2026-11-17",
+          "open": 82150.62,
+          "close": 82532.19,
+          "high": 82897.49,
+          "low": 82091.9
+        },
+        {
+          "date": "2026-11-18",
+          "open": 82376.56,
+          "close": 82031.81,
+          "high": 82578.87,
+          "low": 81780.47
+        },
+        {
+          "date": "2026-11-19",
+          "open": 82074.16,
+          "close": 83021.75,
+          "high": 83043.87,
+          "low": 81698.63
+        },
+        {
+          "date": "2026-11-20",
+          "open": 82558.25,
+          "close": 83919.71,
+          "high": 84037.96,
+          "low": 82403.27
+        },
+        {
+          "date": "2026-11-23",
+          "open": 84421.97,
+          "close": 82435.99,
+          "high": 84662.96,
+          "low": 82395.88
+        },
+        {
+          "date": "2026-11-25",
+          "open": 83436.89,
+          "close": 83938.28,
+          "high": 84498.21,
+          "low": 83380.75
+        },
+        {
+          "date": "2026-11-26",
+          "open": 84301.4,
+          "close": 84328.59,
+          "high": 84551.74,
+          "low": 83754.66
+        },
+        {
+          "date": "2026-11-27",
+          "open": 84093.24,
+          "close": 83339.26,
+          "high": 84286.18,
+          "low": 83208.33
+        },
+        {
+          "date": "2026-11-30",
+          "open": 83979.03,
+          "close": 85021.02,
+          "high": 85021.02,
+          "low": 83767.0
+        },
+        {
+          "date": "2026-12-01",
+          "open": 84897.3203,
+          "close": 84483.0781,
+          "high": 84982.2266,
+          "low": 84231.8672
+        },
+        {
+          "date": "2026-12-02",
+          "open": 84075.9766,
+          "close": 83630.6875,
+          "high": 84122.1016,
+          "low": 83215.0625
+        },
+        {
+          "date": "2026-12-03",
+          "open": 84133.7969,
+          "close": 83367.3672,
+          "high": 84176.9531,
+          "low": 83001.2109
+        },
+        {
+          "date": "2026-12-04",
+          "open": 83683.0703,
+          "close": 83796.9375,
+          "high": 84178.3594,
+          "low": 82962.25
+        },
+        {
+          "date": "2026-12-07",
+          "open": 83941.6328,
+          "close": 84478.1328,
+          "high": 84505.0391,
+          "low": 83694.5938
+        },
+        {
+          "date": "2026-12-08",
+          "open": 84438.3438,
+          "close": 84539.0234,
+          "high": 85230.9688,
+          "low": 84325.9063
+        }
+      ],
+      "source_received_at": "2026-12-08T13:56:56.488834Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -2223,11 +2381,11 @@
       "name": "ASX 200",
       "region": "Australia",
       "data_date": "2026-12-08",
-      "fused_risk": 0.21922192513368985,
-      "continuous_risk": 0.17219251336898395,
-      "discrete_risk": 0.23248663101604278,
-      "predicted_price_ratio": 1.003328800201416,
-      "discrete_downside_probability": 0.0749446377158165,
+      "fused_risk": 0.21908823529411767,
+      "continuous_risk": 0.17205882352941176,
+      "discrete_risk": 0.2323529411764706,
+      "predicted_price_ratio": 1.0033290386199951,
+      "discrete_downside_probability": 0.07494460046291351,
       "signal": false,
       "status": "experimental",
       "candles": [
@@ -2372,21 +2530,16 @@
           "low": 9128.6
         }
       ],
-      "source_received_at": "2026-12-08T07:08:07.474742Z",
+      "source_received_at": "2026-12-08T13:56:58.321097Z",
       "is_final": null,
       "quality_issues": []
     }
   ],
-  "unavailable_markets": [
-    {
-      "id": "sensex",
-      "reason": "source_unavailable"
-    }
-  ],
+  "unavailable_markets": [],
   "monitoring_performance": {
     "definition": "retrospective latest prediction per market/input session; next exchange session close, observed after close plus delivery buffer",
-    "unique_predictions": 618,
-    "evaluable_predictions": 602,
+    "unique_predictions": 621,
+    "evaluable_predictions": 605,
     "evaluation_start_date": "2026-09-30",
     "evaluation_end_date": "2026-12-08",
     "validation_baseline": {
@@ -2400,27 +2553,27 @@
     "thresholds": [
       {
         "threshold": 0.7,
-        "evaluable_count": 253,
+        "evaluable_count": 255,
         "downside_over_1pct_count": 66,
-        "downside_over_1pct_rate": 0.2608695652173913,
+        "downside_over_1pct_rate": 0.25882352941176473,
         "any_decline_count": 127,
-        "any_decline_rate": 0.5019762845849802
+        "any_decline_rate": 0.4980392156862745
       },
       {
         "threshold": 0.75,
-        "evaluable_count": 217,
+        "evaluable_count": 218,
         "downside_over_1pct_count": 58,
-        "downside_over_1pct_rate": 0.2672811059907834,
+        "downside_over_1pct_rate": 0.26605504587155965,
         "any_decline_count": 109,
-        "any_decline_rate": 0.5023041474654378
+        "any_decline_rate": 0.5
       },
       {
         "threshold": 0.8,
-        "evaluable_count": 163,
+        "evaluable_count": 164,
         "downside_over_1pct_count": 38,
-        "downside_over_1pct_rate": 0.2331288343558282,
+        "downside_over_1pct_rate": 0.23170731707317074,
         "any_decline_count": 76,
-        "any_decline_rate": 0.4662576687116564
+        "any_decline_rate": 0.4634146341463415
       },
       {
         "threshold": 0.85,
@@ -2433,13 +2586,13 @@
     ],
     "path_comparison": {
       "schema_version": 1,
-      "source_run_id": "2026-12-08T07-07-46Z",
-      "generated_at": "2026-12-08T07:08:19.790461Z",
+      "source_run_id": "2026-12-08T13-56-36Z",
+      "generated_at": "2026-12-08T13:57:08.290765Z",
       "event": "next_session_return_lt_minus_0_01",
       "is_prospective": false,
       "method": "latest_per_input_session_next_exchange_close",
-      "unique_predictions": 618,
-      "evaluable_predictions": 602,
+      "unique_predictions": 621,
+      "evaluable_predictions": 605,
       "excluded_counts": {
         "target_not_closed": 15,
         "missing_session_close": 1
@@ -2452,21 +2605,21 @@
           "thresholds": [
             {
               "threshold": 0.7,
-              "signal_count": 253,
+              "signal_count": 255,
               "hit_count": 66,
-              "hit_rate": 0.2608695652173913
+              "hit_rate": 0.25882352941176473
             },
             {
               "threshold": 0.75,
-              "signal_count": 217,
+              "signal_count": 218,
               "hit_count": 58,
-              "hit_rate": 0.2672811059907834
+              "hit_rate": 0.26605504587155965
             },
             {
               "threshold": 0.8,
-              "signal_count": 163,
+              "signal_count": 164,
               "hit_count": 38,
-              "hit_rate": 0.2331288343558282
+              "hit_rate": 0.23170731707317074
             },
             {
               "threshold": 0.85,
@@ -2510,27 +2663,27 @@
           "thresholds": [
             {
               "threshold": 0.7,
-              "signal_count": 287,
+              "signal_count": 289,
               "hit_count": 76,
-              "hit_rate": 0.26480836236933797
+              "hit_rate": 0.2629757785467128
             },
             {
               "threshold": 0.75,
-              "signal_count": 249,
+              "signal_count": 251,
               "hit_count": 67,
-              "hit_rate": 0.26907630522088355
+              "hit_rate": 0.26693227091633465
             },
             {
               "threshold": 0.8,
-              "signal_count": 204,
+              "signal_count": 206,
               "hit_count": 55,
-              "hit_rate": 0.2696078431372549
+              "hit_rate": 0.2669902912621359
             },
             {
               "threshold": 0.85,
-              "signal_count": 171,
+              "signal_count": 173,
               "hit_count": 45,
-              "hit_rate": 0.2631578947368421
+              "hit_rate": 0.26011560693641617
             }
           ]
         }
