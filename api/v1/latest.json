@@ -1,8 +1,8 @@
 {
-  "published_at": "2026-12-09T15:56:42.211095Z",
-  "release_seq": 70,
+  "published_at": "2026-12-10T09:35:33.329355Z",
+  "release_seq": 71,
   "schema_version": 1,
-  "sha256": "79fb5a3ded29bc6e234fd73fef37b1c99d51aed2a58b8f32c90e967cc968a300",
-  "snapshot_id": "2026-12-09T15-56-05Z-6ca11a69dbfb",
-  "snapshot_path": "snapshots/79fb5a3ded29bc6e234fd73fef37b1c99d51aed2a58b8f32c90e967cc968a300.json"
+  "sha256": "942362883faff411b4d727719de28e6a1b6cf0a58090daf5a08b41e01f9efef8",
+  "snapshot_id": "2026-12-10T09-34-56Z-768b8535b6f9",
+  "snapshot_path": "snapshots/942362883faff411b4d727719de28e6a1b6cf0a58090daf5a08b41e01f9efef8.json"
 }
