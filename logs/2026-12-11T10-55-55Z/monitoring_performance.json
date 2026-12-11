@@ -1,0 +1,161 @@
+{
+  "definition": "retrospective latest prediction per market/input session; next exchange session close, observed after close plus delivery buffer",
+  "unique_predictions": 667,
+  "evaluable_predictions": 651,
+  "evaluation_start_date": "2026-09-30",
+  "evaluation_end_date": "2026-12-11",
+  "validation_baseline": {
+    "period": "2019-01-01 to 2024-12-31",
+    "samples": 14960,
+    "downside_over_1pct_count": 2141,
+    "downside_over_1pct_rate": 0.1431149732620321,
+    "any_decline_count": 7013,
+    "any_decline_rate": 0.4687834224598931
+  },
+  "thresholds": [
+    {
+      "threshold": 0.7,
+      "evaluable_count": 266,
+      "downside_over_1pct_count": 71,
+      "downside_over_1pct_rate": 0.2669172932330827,
+      "any_decline_count": 134,
+      "any_decline_rate": 0.5037593984962406
+    },
+    {
+      "threshold": 0.75,
+      "evaluable_count": 225,
+      "downside_over_1pct_count": 61,
+      "downside_over_1pct_rate": 0.27111111111111114,
+      "any_decline_count": 113,
+      "any_decline_rate": 0.5022222222222222
+    },
+    {
+      "threshold": 0.8,
+      "evaluable_count": 167,
+      "downside_over_1pct_count": 39,
+      "downside_over_1pct_rate": 0.23353293413173654,
+      "any_decline_count": 77,
+      "any_decline_rate": 0.46107784431137727
+    },
+    {
+      "threshold": 0.85,
+      "evaluable_count": 120,
+      "downside_over_1pct_count": 27,
+      "downside_over_1pct_rate": 0.225,
+      "any_decline_count": 51,
+      "any_decline_rate": 0.425
+    }
+  ],
+  "path_comparison": {
+    "schema_version": 1,
+    "source_run_id": "2026-12-11T10-55-55Z",
+    "generated_at": "2026-12-11T10:56:23.355665Z",
+    "event": "next_session_return_lt_minus_0_01",
+    "is_prospective": false,
+    "method": "latest_per_input_session_next_exchange_close",
+    "unique_predictions": 667,
+    "evaluable_predictions": 651,
+    "excluded_counts": {
+      "target_not_closed": 15,
+      "missing_session_close": 1
+    },
+    "evaluation_start_date": "2026-09-30",
+    "evaluation_end_date": "2026-12-11",
+    "paths": [
+      {
+        "id": "fused",
+        "thresholds": [
+          {
+            "threshold": 0.7,
+            "signal_count": 266,
+            "hit_count": 71,
+            "hit_rate": 0.2669172932330827
+          },
+          {
+            "threshold": 0.75,
+            "signal_count": 225,
+            "hit_count": 61,
+            "hit_rate": 0.27111111111111114
+          },
+          {
+            "threshold": 0.8,
+            "signal_count": 167,
+            "hit_count": 39,
+            "hit_rate": 0.23353293413173654
+          },
+          {
+            "threshold": 0.85,
+            "signal_count": 120,
+            "hit_count": 27,
+            "hit_rate": 0.225
+          }
+        ]
+      },
+      {
+        "id": "continuous",
+        "thresholds": [
+          {
+            "threshold": 0.7,
+            "signal_count": 213,
+            "hit_count": 51,
+            "hit_rate": 0.23943661971830985
+          },
+          {
+            "threshold": 0.75,
+            "signal_count": 184,
+            "hit_count": 43,
+            "hit_rate": 0.23369565217391305
+          },
+          {
+            "threshold": 0.8,
+            "signal_count": 163,
+            "hit_count": 35,
+            "hit_rate": 0.2147239263803681
+          },
+          {
+            "threshold": 0.85,
+            "signal_count": 133,
+            "hit_count": 29,
+            "hit_rate": 0.21804511278195488
+          }
+        ]
+      },
+      {
+        "id": "discrete",
+        "thresholds": [
+          {
+            "threshold": 0.7,
+            "signal_count": 311,
+            "hit_count": 83,
+            "hit_rate": 0.26688102893890675
+          },
+          {
+            "threshold": 0.75,
+            "signal_count": 269,
+            "hit_count": 73,
+            "hit_rate": 0.27137546468401486
+          },
+          {
+            "threshold": 0.8,
+            "signal_count": 220,
+            "hit_count": 61,
+            "hit_rate": 0.2772727272727273
+          },
+          {
+            "threshold": 0.85,
+            "signal_count": 183,
+            "hit_count": 50,
+            "hit_rate": 0.273224043715847
+          }
+        ]
+      }
+    ],
+    "baseline": {
+      "samples": 14960,
+      "hits": 2141,
+      "rate": 0.1431149732620321,
+      "period_start": "2019-01-01",
+      "period_end": "2024-12-31"
+    }
+  }
+}
