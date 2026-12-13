@@ -1,0 +1,18 @@
+{
+  "run_id": "2026-12-13T17-00-16Z",
+  "created_at": "2026-12-13 17:00 UTC",
+  "input_file": "inputs_ohlc.json",
+  "input_sha256": "f932e17bbc7f5e28ff29f5849ef89826b0439ec10e434fc3b38f8f43cf864975",
+  "output_file": "outputs_predictions.json",
+  "output_sha256": "65ee8979af6cb0fbbf7232a78a086a9a3f20bfdf42d36ae9b42c140243b4ac2a",
+  "model_manifest": "/home/runner/work/septoken-risk-monitor-model/septoken-risk-monitor-model/checkpoints/website_baseline_seed5337/manifest.json",
+  "market_count": 16,
+  "requested_market_count": 16,
+  "unavailable_market_count": 0,
+  "failure_file": "market_failures.json",
+  "failure_sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+  "performance_file": "monitoring_performance.json",
+  "performance_sha256": "6cec0717897f27286bcc6bbbcf2ae7fa32ccbafd9f37ab0d2c2019d67d913e99",
+  "performance_records_file": "monitoring_records.json",
+  "performance_records_sha256": "b83772b07d32a35d9efb8324f80bbf6a2fb5920fd985568e770cc5ce06eb222f"
+}
