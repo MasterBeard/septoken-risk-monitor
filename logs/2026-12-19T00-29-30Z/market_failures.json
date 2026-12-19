@@ -1,0 +1,8 @@
+{
+  "kospi": {
+    "stage": "source",
+    "error_type": "ValueError",
+    "error": "Invalid OHLC in model input; refusing to silently use an older row: [{\"date\": \"2026-12-18\", \"open\": \"5145.5698\", \"close\": \"0.0\", \"high\": \"5236.4399\", \"low\": \"5113.7598\"}]",
+    "failed_at": "2026-12-19T00:29:45.375226Z"
+  }
+}
