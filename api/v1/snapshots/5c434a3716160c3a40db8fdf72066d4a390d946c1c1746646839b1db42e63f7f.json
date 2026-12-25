@@ -1,0 +1,2939 @@
+{
+  "artifact_kind": "production",
+  "calendar_checked_at": "2026-12-25T09:53:08.617013Z",
+  "generated_at": "2026-12-25T09:52:51.228739Z",
+  "generation_started_at": "2026-12-25T09:52:30.395908Z",
+  "markets": [
+    {
+      "calendar_id": "XNYS",
+      "calendar_version": "4.13.2",
+      "candles": [
+        {
+          "close": 7297.4902,
+          "date": "2026-11-27",
+          "high": 7304.1001,
+          "low": 7211.46,
+          "open": 7262.6099
+        },
+        {
+          "close": 7344.73,
+          "date": "2026-11-30",
+          "high": 7372.7002,
+          "low": 7304.9399,
+          "open": 7328.27
+        },
+        {
+          "close": 7404.2002,
+          "date": "2026-12-01",
+          "high": 7417.3599,
+          "low": 7350.23,
+          "open": 7368.4702
+        },
+        {
+          "close": 7401.2598,
+          "date": "2026-12-02",
+          "high": 7427.3599,
+          "low": 7381.75,
+          "open": 7390.6802
+        },
+        {
+          "close": 7405.98,
+          "date": "2026-12-03",
+          "high": 7421.7798,
+          "low": 7345.4702,
+          "open": 7356.7598
+        },
+        {
+          "close": 7297.0698,
+          "date": "2026-12-04",
+          "high": 7372.1401,
+          "low": 7269.2002,
+          "open": 7351.6899
+        },
+        {
+          "close": 7222.54,
+          "date": "2026-12-07",
+          "high": 7265.6299,
+          "low": 7200.6699,
+          "open": 7259.1001
+        },
+        {
+          "close": 7257.0801,
+          "date": "2026-12-08",
+          "high": 7270.1001,
+          "low": 7204.8901,
+          "open": 7235.29
+        },
+        {
+          "close": 7258.0698,
+          "date": "2026-12-09",
+          "high": 7287.5098,
+          "low": 7157.3101,
+          "open": 7239.3901
+        },
+        {
+          "close": 7046.5698,
+          "date": "2026-12-10",
+          "high": 7266.1299,
+          "low": 7038.6699,
+          "open": 7206.0801
+        },
+        {
+          "close": 7066.1699,
+          "date": "2026-12-11",
+          "high": 7124.7402,
+          "low": 7029.1299,
+          "open": 7035.73
+        },
+        {
+          "close": 6984.5801,
+          "date": "2026-12-14",
+          "high": 7126.6001,
+          "low": 6983.6899,
+          "open": 7081.46
+        },
+        {
+          "close": 6893.46,
+          "date": "2026-12-15",
+          "high": 7025.1401,
+          "low": 6893.3198,
+          "open": 7019.0801
+        },
+        {
+          "close": 6974.0801,
+          "date": "2026-12-16",
+          "high": 6993.77,
+          "low": 6885.9102,
+          "open": 6929.5098
+        },
+        {
+          "close": 7196.6001,
+          "date": "2026-12-17",
+          "high": 7198.5,
+          "low": 7055.4702,
+          "open": 7055.4702
+        },
+        {
+          "close": 7301.3301,
+          "date": "2026-12-18",
+          "high": 7317.1299,
+          "low": 7181.0601,
+          "open": 7199.2598
+        },
+        {
+          "close": 7349.1602,
+          "date": "2026-12-21",
+          "high": 7366.6699,
+          "low": 7316.6201,
+          "open": 7345.25
+        },
+        {
+          "close": 7318.0698,
+          "date": "2026-12-22",
+          "high": 7322.54,
+          "low": 7277.3599,
+          "open": 7313.6802
+        },
+        {
+          "close": 7378.4399,
+          "date": "2026-12-23",
+          "high": 7380.3101,
+          "low": 7301.8198,
+          "open": 7316.9302
+        },
+        {
+          "close": 7430.9302,
+          "date": "2026-12-24",
+          "high": 7436.5898,
+          "low": 7393.8701,
+          "open": 7396.3501
+        }
+      ],
+      "coverage": "original",
+      "data_status": "unverified",
+      "exchange_timezone": "America/New_York",
+      "expected_session_date": "2026-12-24",
+      "finality_source": "unknown",
+      "fresh_until": "2026-12-28T21:15:00Z",
+      "id": "sp500",
+      "input_close_at": "2026-12-24T18:00:00Z",
+      "input_session_date": "2026-12-24",
+      "is_final": null,
+      "name": "标普 500",
+      "notification_eligible": false,
+      "prediction_id": "2026-12-25T09-52-30Z-a2b60d028f73:sp500:2026-12-24",
+      "prediction_run_id": "2026-12-25T09-52-30Z",
+      "quality_issues": [
+        "finality_unconfirmed"
+      ],
+      "reference_alert_eligible": false,
+      "risk": {
+        "continuous_rank": 0.39491978609625666,
+        "discrete_rank": 0.16510695187165775,
+        "model_signal": false,
+        "score": 0.21566577540106951
+      },
+      "session_status": "current",
+      "source_received_at": "2026-12-25T09:52:32.412666Z",
+      "target_close_at": "2026-12-28T21:00:00Z",
+      "target_open_at": "2026-12-28T14:30:00Z",
+      "target_session_date": "2026-12-28"
+    },
+    {
+      "calendar_id": "XNYS",
+      "calendar_version": "4.13.2",
+      "candles": [
+        {
+          "close": 50774.9414,
+          "date": "2026-11-27",
+          "high": 50830.1914,
+          "low": 50398.2891,
+          "open": 50458.8594
+        },
+        {
+          "close": 50823.7305,
+          "date": "2026-11-30",
+          "high": 51073.1797,
+          "low": 50754.2188,
+          "open": 50933.1484
+        },
+        {
+          "close": 50935.3281,
+          "date": "2026-12-01",
+          "high": 51070.8906,
+          "low": 50703.3281,
+          "open": 50771.1719
+        },
+        {
+          "close": 51257.3203,
+          "date": "2026-12-02",
+          "high": 51429.3281,
+          "low": 50952.0898,
+          "open": 50952.0898
+        },
+        {
+          "close": 51156.8711,
+          "date": "2026-12-03",
+          "high": 51245.9688,
+          "low": 50736.0391,
+          "open": 50853.1016
+        },
+        {
+          "close": 50760.7891,
+          "date": "2026-12-04",
+          "high": 51372.5391,
+          "low": 50641.4492,
+          "open": 51143.4297
+        },
+        {
+          "close": 50420.6094,
+          "date": "2026-12-07",
+          "high": 50905.9219,
+          "low": 50322.2109,
+          "open": 50808.5195
+        },
+        {
+          "close": 50738.8008,
+          "date": "2026-12-08",
+          "high": 50771.3398,
+          "low": 50262.1211,
+          "open": 50448.9414
+        },
+        {
+          "close": 50735.1719,
+          "date": "2026-12-09",
+          "high": 50979.7188,
+          "low": 50151.3203,
+          "open": 50634.4297
+        },
+        {
+          "close": 49148.5898,
+          "date": "2026-12-10",
+          "high": 50480.3516,
+          "low": 49106.2695,
+          "open": 50310.7383
+        },
+        {
+          "close": 48993.8789,
+          "date": "2026-12-11",
+          "high": 49501.7617,
+          "low": 48968.9492,
+          "open": 48968.9492
+        },
+        {
+          "close": 48499.5508,
+          "date": "2026-12-14",
+          "high": 49144.1797,
+          "low": 48495.0586,
+          "open": 49018.9609
+        },
+        {
+          "close": 47713.5117,
+          "date": "2026-12-15",
+          "high": 48714.0508,
+          "low": 47706.9219,
+          "open": 48584.1992
+        },
+        {
+          "close": 47916.4219,
+          "date": "2026-12-16",
+          "high": 48094.7812,
+          "low": 47513.9688,
+          "open": 47637.1719
+        },
+        {
+          "close": 48973.7891,
+          "date": "2026-12-17",
+          "high": 48985.3008,
+          "low": 48154.6719,
+          "open": 48230.2695
+        },
+        {
+          "close": 49574.6289,
+          "date": "2026-12-18",
+          "high": 49850.1094,
+          "low": 49019.6289,
+          "open": 49158.9297
+        },
+        {
+          "close": 49799.8281,
+          "date": "2026-12-21",
+          "high": 49931.8203,
+          "low": 49654.3906,
+          "open": 49717.3281
+        },
+        {
+          "close": 49781.2305,
+          "date": "2026-12-22",
+          "high": 49907.0391,
+          "low": 49585.3984,
+          "open": 49787.2891
+        },
+        {
+          "close": 50106.4609,
+          "date": "2026-12-23",
+          "high": 50118.8398,
+          "low": 49794.0781,
+          "open": 49840.1289
+        },
+        {
+          "close": 50539.1484,
+          "date": "2026-12-24",
+          "high": 50554.5117,
+          "low": 50223.4688,
+          "open": 50234.9297
+        }
+      ],
+      "coverage": "original",
+      "data_status": "unverified",
+      "exchange_timezone": "America/New_York",
+      "expected_session_date": "2026-12-24",
+      "finality_source": "unknown",
+      "fresh_until": "2026-12-28T21:15:00Z",
+      "id": "dow",
+      "input_close_at": "2026-12-24T18:00:00Z",
+      "input_session_date": "2026-12-24",
+      "is_final": null,
+      "name": "道琼斯",
+      "notification_eligible": false,
+      "prediction_id": "2026-12-25T09-52-30Z-a2b60d028f73:dow:2026-12-24",
+      "prediction_run_id": "2026-12-25T09-52-30Z",
+      "quality_issues": [
+        "finality_unconfirmed"
+      ],
+      "reference_alert_eligible": false,
+      "risk": {
+        "continuous_rank": 0.4088235294117647,
+        "discrete_rank": 0.3628342245989305,
+        "model_signal": false,
+        "score": 0.37295187165775406
+      },
+      "session_status": "current",
+      "source_received_at": "2026-12-25T09:52:32.788785Z",
+      "target_close_at": "2026-12-28T21:00:00Z",
+      "target_open_at": "2026-12-28T14:30:00Z",
+      "target_session_date": "2026-12-28"
+    },
+    {
+      "calendar_id": "XETR",
+      "calendar_version": "4.13.2",
+      "candles": [
+        {
+          "close": 25215.52,
+          "date": "2026-11-26",
+          "high": 25300.88,
+          "low": 25114.25,
+          "open": 25153.11
+        },
+        {
+          "close": 25441.24,
+          "date": "2026-11-27",
+          "high": 25472.18,
+          "low": 25292.76,
+          "open": 25409.54
+        },
+        {
+          "close": 25373.68,
+          "date": "2026-11-30",
+          "high": 25619.03,
+          "low": 25359.51,
+          "open": 25591.69
+        },
+        {
+          "close": 25558.8,
+          "date": "2026-12-01",
+          "high": 25594.91,
+          "low": 25429.85,
+          "open": 25558.6
+        },
+        {
+          "close": 25801.24,
+          "date": "2026-12-02",
+          "high": 25840.18,
+          "low": 25568.54,
+          "open": 25617.93
+        },
+        {
+          "close": 25812.68,
+          "date": "2026-12-03",
+          "high": 25940.45,
+          "low": 25716.14,
+          "open": 25882.19
+        },
+        {
+          "close": 25917.05,
+          "date": "2026-12-04",
+          "high": 25996.25,
+          "low": 25683.29,
+          "open": 25721.39
+        },
+        {
+          "close": 25799.36,
+          "date": "2026-12-07",
+          "high": 25936.01,
+          "low": 25781.76,
+          "open": 25824.97
+        },
+        {
+          "close": 25758.99,
+          "date": "2026-12-08",
+          "high": 25984.54,
+          "low": 25683.14,
+          "open": 25913.19
+        },
+        {
+          "close": 25975.26,
+          "date": "2026-12-09",
+          "high": 26072.25,
+          "low": 25829.32,
+          "open": 25882.15
+        },
+        {
+          "close": 25605.05,
+          "date": "2026-12-10",
+          "high": 25952.24,
+          "low": 25594.77,
+          "open": 25913.44
+        },
+        {
+          "close": 25315.6,
+          "date": "2026-12-11",
+          "high": 25317.92,
+          "low": 24890.77,
+          "open": 25114.29
+        },
+        {
+          "close": 25358.32,
+          "date": "2026-12-14",
+          "high": 25470.7,
+          "low": 25274.05,
+          "open": 25366.17
+        },
+        {
+          "close": 25141.77,
+          "date": "2026-12-15",
+          "high": 25345.38,
+          "low": 25079.0,
+          "open": 25320.87
+        },
+        {
+          "close": 24823.37,
+          "date": "2026-12-16",
+          "high": 25054.23,
+          "low": 24778.39,
+          "open": 25048.47
+        },
+        {
+          "close": 25175.51,
+          "date": "2026-12-17",
+          "high": 25196.85,
+          "low": 25003.9,
+          "open": 25056.84
+        },
+        {
+          "close": 25464.88,
+          "date": "2026-12-18",
+          "high": 25483.46,
+          "low": 25156.29,
+          "open": 25159.48
+        },
+        {
+          "close": 25786.97,
+          "date": "2026-12-21",
+          "high": 25809.0,
+          "low": 25619.57,
+          "open": 25682.28
+        },
+        {
+          "close": 25939.93,
+          "date": "2026-12-22",
+          "high": 26069.0,
+          "low": 25842.73,
+          "open": 25971.28
+        },
+        {
+          "close": 26305.62,
+          "date": "2026-12-23",
+          "high": 26419.69,
+          "low": 26116.01,
+          "open": 26165.75
+        }
+      ],
+      "coverage": "original",
+      "data_status": "unverified",
+      "exchange_timezone": "Europe/Berlin",
+      "expected_session_date": "2026-12-23",
+      "finality_source": "unknown",
+      "fresh_until": "2026-12-28T16:45:00Z",
+      "id": "dax",
+      "input_close_at": "2026-12-23T16:30:00Z",
+      "input_session_date": "2026-12-23",
+      "is_final": null,
+      "name": "德国 DAX",
+      "notification_eligible": false,
+      "prediction_id": "2026-12-25T09-52-30Z-a2b60d028f73:dax:2026-12-23",
+      "prediction_run_id": "2026-12-25T09-52-30Z",
+      "quality_issues": [
+        "finality_unconfirmed"
+      ],
+      "reference_alert_eligible": false,
+      "risk": {
+        "continuous_rank": 0.28088235294117647,
+        "discrete_rank": 0.3628342245989305,
+        "model_signal": false,
+        "score": 0.34480481283422465
+      },
+      "session_status": "current",
+      "source_received_at": "2026-12-25T09:52:34.124133Z",
+      "target_close_at": "2026-12-28T16:30:00Z",
+      "target_open_at": "2026-12-28T08:00:00Z",
+      "target_session_date": "2026-12-28"
+    },
+    {
+      "calendar_id": "XLON",
+      "calendar_version": "4.13.2",
+      "candles": [
+        {
+          "close": 10698.81,
+          "date": "2026-11-27",
+          "high": 10714.1,
+          "low": 10609.16,
+          "open": 10609.16
+        },
+        {
+          "close": 10695.16,
+          "date": "2026-11-30",
+          "high": 10749.97,
+          "low": 10689.84,
+          "open": 10699.53
+        },
+        {
+          "close": 10785.39,
+          "date": "2026-12-01",
+          "high": 10795.77,
+          "low": 10694.31,
+          "open": 10694.31
+        },
+        {
+          "close": 10924.1,
+          "date": "2026-12-02",
+          "high": 10945.25,
+          "low": 10785.49,
+          "open": 10785.62
+        },
+        {
+          "close": 10926.52,
+          "date": "2026-12-03",
+          "high": 10974.68,
+          "low": 10904.7,
+          "open": 10925.21
+        },
+        {
+          "close": 10976.26,
+          "date": "2026-12-04",
+          "high": 11021.58,
+          "low": 10914.08,
+          "open": 10927.38
+        },
+        {
+          "close": 10976.93,
+          "date": "2026-12-07",
+          "high": 11022.97,
+          "low": 10956.09,
+          "open": 10976.39
+        },
+        {
+          "close": 10951.74,
+          "date": "2026-12-08",
+          "high": 11025.61,
+          "low": 10930.07,
+          "open": 10976.99
+        },
+        {
+          "close": 10978.17,
+          "date": "2026-12-09",
+          "high": 11020.64,
+          "low": 10950.71,
+          "open": 10951.44
+        },
+        {
+          "close": 10877.32,
+          "date": "2026-12-10",
+          "high": 10986.25,
+          "low": 10874.9,
+          "open": 10978.75
+        },
+        {
+          "close": 10790.92,
+          "date": "2026-12-11",
+          "high": 10877.42,
+          "low": 10665.62,
+          "open": 10877.16
+        },
+        {
+          "close": 10757.71,
+          "date": "2026-12-14",
+          "high": 10823.19,
+          "low": 10757.71,
+          "open": 10791.69
+        },
+        {
+          "close": 10604.86,
+          "date": "2026-12-15",
+          "high": 10762.49,
+          "low": 10592.96,
+          "open": 10758.45
+        },
+        {
+          "close": 10496.61,
+          "date": "2026-12-16",
+          "high": 10606.9,
+          "low": 10472.72,
+          "open": 10606.28
+        },
+        {
+          "close": 10596.25,
+          "date": "2026-12-17",
+          "high": 10600.75,
+          "low": 10494.16,
+          "open": 10496.1
+        },
+        {
+          "close": 10684.84,
+          "date": "2026-12-18",
+          "high": 10712.59,
+          "low": 10588.37,
+          "open": 10595.32
+        },
+        {
+          "close": 10753.45,
+          "date": "2026-12-21",
+          "high": 10753.45,
+          "low": 10661.37,
+          "open": 10685.2
+        },
+        {
+          "close": 10802.32,
+          "date": "2026-12-22",
+          "high": 10832.01,
+          "low": 10753.74,
+          "open": 10754.02
+        },
+        {
+          "close": 10907.42,
+          "date": "2026-12-23",
+          "high": 10947.92,
+          "low": 10802.94,
+          "open": 10802.94
+        },
+        {
+          "close": 10938.0,
+          "date": "2026-12-24",
+          "high": 10954.93,
+          "low": 10905.14,
+          "open": 10906.67
+        }
+      ],
+      "coverage": "original",
+      "data_status": "unverified",
+      "exchange_timezone": "Europe/London",
+      "expected_session_date": "2026-12-24",
+      "finality_source": "unknown",
+      "fresh_until": "2026-12-29T16:45:00Z",
+      "id": "ftse100",
+      "input_close_at": "2026-12-24T12:30:00Z",
+      "input_session_date": "2026-12-24",
+      "is_final": null,
+      "name": "富时 100",
+      "notification_eligible": false,
+      "prediction_id": "2026-12-25T09-52-30Z-a2b60d028f73:ftse100:2026-12-24",
+      "prediction_run_id": "2026-12-25T09-52-30Z",
+      "quality_issues": [
+        "finality_unconfirmed"
+      ],
+      "reference_alert_eligible": false,
+      "risk": {
+        "continuous_rank": 0.5255347593582887,
+        "discrete_rank": 0.14378342245989303,
+        "model_signal": false,
+        "score": 0.2277687165775401
+      },
+      "session_status": "current",
+      "source_received_at": "2026-12-25T09:52:36.293652Z",
+      "target_close_at": "2026-12-29T16:30:00Z",
+      "target_open_at": "2026-12-29T08:00:00Z",
+      "target_session_date": "2026-12-29"
+    },
+    {
+      "calendar_id": "XPAR",
+      "calendar_version": "4.13.2",
+      "candles": [
+        {
+          "close": 8156.09,
+          "date": "2026-11-27",
+          "high": 8172.46,
+          "low": 8106.57,
+          "open": 8106.57
+        },
+        {
+          "close": 8150.11,
+          "date": "2026-11-30",
+          "high": 8205.96,
+          "low": 8149.8,
+          "open": 8189.75
+        },
+        {
+          "close": 8217.69,
+          "date": "2026-12-01",
+          "high": 8217.69,
+          "low": 8162.88,
+          "open": 8205.28
+        },
+        {
+          "close": 8359.09,
+          "date": "2026-12-02",
+          "high": 8377.29,
+          "low": 8247.96,
+          "open": 8248.64
+        },
+        {
+          "close": 8365.59,
+          "date": "2026-12-03",
+          "high": 8390.46,
+          "low": 8351.94,
+          "open": 8351.94
+        },
+        {
+          "close": 8347.4,
+          "date": "2026-12-04",
+          "high": 8402.94,
+          "low": 8344.61,
+          "open": 8376.52
+        },
+        {
+          "close": 8346.75,
+          "date": "2026-12-07",
+          "high": 8388.87,
+          "low": 8333.89,
+          "open": 8334.77
+        },
+        {
+          "close": 8310.46,
+          "date": "2026-12-08",
+          "high": 8406.46,
+          "low": 8307.9,
+          "open": 8391.54
+        },
+        {
+          "close": 8375.78,
+          "date": "2026-12-09",
+          "high": 8403.76,
+          "low": 8334.14,
+          "open": 8345.7
+        },
+        {
+          "close": 8260.81,
+          "date": "2026-12-10",
+          "high": 8369.83,
+          "low": 8260.81,
+          "open": 8368.91
+        },
+        {
+          "close": 8230.29,
+          "date": "2026-12-11",
+          "high": 8230.29,
+          "low": 8086.3,
+          "open": 8135.63
+        },
+        {
+          "close": 8216.08,
+          "date": "2026-12-14",
+          "high": 8277.52,
+          "low": 8216.08,
+          "open": 8231.55
+        },
+        {
+          "close": 8124.02,
+          "date": "2026-12-15",
+          "high": 8209.74,
+          "low": 8102.02,
+          "open": 8198.01
+        },
+        {
+          "close": 8012.95,
+          "date": "2026-12-16",
+          "high": 8075.45,
+          "low": 8002.44,
+          "open": 8060.83
+        },
+        {
+          "close": 8074.45,
+          "date": "2026-12-17",
+          "high": 8082.47,
+          "low": 8028.07,
+          "open": 8049.88
+        },
+        {
+          "close": 8154.31,
+          "date": "2026-12-18",
+          "high": 8168.9,
+          "low": 8057.04,
+          "open": 8072.31
+        },
+        {
+          "close": 8221.56,
+          "date": "2026-12-21",
+          "high": 8230.29,
+          "low": 8172.17,
+          "open": 8172.6
+        },
+        {
+          "close": 8267.09,
+          "date": "2026-12-22",
+          "high": 8315.8,
+          "low": 8257.83,
+          "open": 8283.54
+        },
+        {
+          "close": 8355.68,
+          "date": "2026-12-23",
+          "high": 8378.4,
+          "low": 8303.08,
+          "open": 8323.09
+        },
+        {
+          "close": 8382.2,
+          "date": "2026-12-24",
+          "high": 8388.84,
+          "low": 8368.05,
+          "open": 8372.43
+        }
+      ],
+      "coverage": "original",
+      "data_status": "unverified",
+      "exchange_timezone": "Europe/Paris",
+      "expected_session_date": "2026-12-24",
+      "finality_source": "unknown",
+      "fresh_until": "2026-12-28T16:45:00Z",
+      "id": "cac40",
+      "input_close_at": "2026-12-24T13:05:00Z",
+      "input_session_date": "2026-12-24",
+      "is_final": null,
+      "name": "法国 CAC 40",
+      "notification_eligible": false,
+      "prediction_id": "2026-12-25T09-52-30Z-a2b60d028f73:cac40:2026-12-24",
+      "prediction_run_id": "2026-12-25T09-52-30Z",
+      "quality_issues": [
+        "finality_unconfirmed"
+      ],
+      "reference_alert_eligible": false,
+      "risk": {
+        "continuous_rank": 0.4788770053475936,
+        "discrete_rank": 0.14378342245989303,
+        "model_signal": false,
+        "score": 0.21750401069518716
+      },
+      "session_status": "current",
+      "source_received_at": "2026-12-25T09:52:37.512869Z",
+      "target_close_at": "2026-12-28T16:30:00Z",
+      "target_open_at": "2026-12-28T08:00:00Z",
+      "target_session_date": "2026-12-28"
+    },
+    {
+      "calendar_id": "XTKS",
+      "calendar_version": "4.13.2",
+      "candles": [
+        {
+          "close": 60070.75,
+          "date": "2026-11-30",
+          "high": 60089.26,
+          "low": 59279.14,
+          "open": 59289.52
+        },
+        {
+          "close": 60355.85,
+          "date": "2026-12-01",
+          "high": 60537.0,
+          "low": 59631.89,
+          "open": 60045.94
+        },
+        {
+          "close": 60632.73,
+          "date": "2026-12-02",
+          "high": 61764.47,
+          "low": 60557.96,
+          "open": 60683.65
+        },
+        {
+          "close": 61609.9,
+          "date": "2026-12-03",
+          "high": 61773.01,
+          "low": 60704.12,
+          "open": 60832.9
+        },
+        {
+          "close": 59944.73,
+          "date": "2026-12-04",
+          "high": 62157.84,
+          "low": 59748.54,
+          "open": 61662.66
+        },
+        {
+          "close": 59623.36,
+          "date": "2026-12-07",
+          "high": 60737.57,
+          "low": 59328.76,
+          "open": 60407.23
+        },
+        {
+          "close": 60012.33,
+          "date": "2026-12-08",
+          "high": 60012.33,
+          "low": 58608.7,
+          "open": 59080.78
+        },
+        {
+          "close": 59354.99,
+          "date": "2026-12-09",
+          "high": 59657.64,
+          "low": 59111.52,
+          "open": 59556.19
+        },
+        {
+          "close": 59814.04,
+          "date": "2026-12-10",
+          "high": 60446.61,
+          "low": 59214.55,
+          "open": 59722.32
+        },
+        {
+          "close": 57564.61,
+          "date": "2026-12-11",
+          "high": 58869.91,
+          "low": 57559.83,
+          "open": 58816.42
+        },
+        {
+          "close": 58683.56,
+          "date": "2026-12-14",
+          "high": 59053.59,
+          "low": 58075.44,
+          "open": 58118.9
+        },
+        {
+          "close": 58198.21,
+          "date": "2026-12-15",
+          "high": 58497.51,
+          "low": 57990.33,
+          "open": 58363.0
+        },
+        {
+          "close": 58033.11,
+          "date": "2026-12-16",
+          "high": 58375.63,
+          "low": 56803.63,
+          "open": 57486.67
+        },
+        {
+          "close": 59765.96,
+          "date": "2026-12-17",
+          "high": 59765.96,
+          "low": 58485.15,
+          "open": 58525.82
+        },
+        {
+          "close": 60482.35,
+          "date": "2026-12-18",
+          "high": 60915.44,
+          "low": 60168.13,
+          "open": 60168.13
+        },
+        {
+          "close": 61438.76,
+          "date": "2026-12-21",
+          "high": 61632.06,
+          "low": 60858.94,
+          "open": 61055.46
+        },
+        {
+          "close": 61013.6,
+          "date": "2026-12-22",
+          "high": 61653.91,
+          "low": 60973.58,
+          "open": 61397.15
+        },
+        {
+          "close": 60196.63,
+          "date": "2026-12-23",
+          "high": 60903.52,
+          "low": 60182.46,
+          "open": 60842.49
+        },
+        {
+          "close": 60615.39,
+          "date": "2026-12-24",
+          "high": 61036.02,
+          "low": 60390.58,
+          "open": 60687.25
+        },
+        {
+          "close": 60245.04,
+          "date": "2026-12-25",
+          "high": 60722.85,
+          "low": 60153.62,
+          "open": 60493.36
+        }
+      ],
+      "coverage": "original",
+      "data_status": "unverified",
+      "exchange_timezone": "Asia/Tokyo",
+      "expected_session_date": "2026-12-25",
+      "finality_source": "unknown",
+      "fresh_until": "2026-12-28T06:45:00Z",
+      "id": "nikkei225",
+      "input_close_at": "2026-12-25T06:30:00Z",
+      "input_session_date": "2026-12-25",
+      "is_final": null,
+      "name": "日经 225",
+      "notification_eligible": false,
+      "prediction_id": "2026-12-25T09-52-30Z-a2b60d028f73:nikkei225:2026-12-25",
+      "prediction_run_id": "2026-12-25T09-52-30Z",
+      "quality_issues": [
+        "finality_unconfirmed"
+      ],
+      "reference_alert_eligible": false,
+      "risk": {
+        "continuous_rank": 0.06918449197860962,
+        "discrete_rank": 0.8669117647058824,
+        "model_signal": true,
+        "score": 0.6914117647058824
+      },
+      "session_status": "current",
+      "source_received_at": "2026-12-25T09:52:38.694058Z",
+      "target_close_at": "2026-12-28T06:30:00Z",
+      "target_open_at": "2026-12-28T00:00:00Z",
+      "target_session_date": "2026-12-28"
+    },
+    {
+      "calendar_id": "XHKG",
+      "calendar_version": "4.13.2",
+      "candles": [
+        {
+          "close": 22694.76953,
+          "date": "2026-11-27",
+          "high": 22781.03,
+          "low": 22263.7,
+          "open": 22263.7
+        },
+        {
+          "close": 22902.42969,
+          "date": "2026-11-30",
+          "high": 22949.09,
+          "low": 22703.96,
+          "open": 22808.02
+        },
+        {
+          "close": 22800.88867,
+          "date": "2026-12-01",
+          "high": 22805.43,
+          "low": 22596.77,
+          "open": 22640.95
+        },
+        {
+          "close": 22663.34961,
+          "date": "2026-12-02",
+          "high": 22721.59,
+          "low": 22466.87,
+          "open": 22635.02
+        },
+        {
+          "close": 22536.62109,
+          "date": "2026-12-03",
+          "high": 22711.45,
+          "low": 22432.69,
+          "open": 22692.47
+        },
+        {
+          "close": 22272.51953,
+          "date": "2026-12-04",
+          "high": 22590.36,
+          "low": 22223.08,
+          "open": 22461.09
+        },
+        {
+          "close": 22351.85938,
+          "date": "2026-12-07",
+          "high": 22544.39,
+          "low": 22206.53,
+          "open": 22337.25
+        },
+        {
+          "close": 22552.78125,
+          "date": "2026-12-08",
+          "high": 22612.6,
+          "low": 22315.63,
+          "open": 22398.4
+        },
+        {
+          "close": 22443.28906,
+          "date": "2026-12-09",
+          "high": 22453.09,
+          "low": 22294.89,
+          "open": 22408.6
+        },
+        {
+          "close": 22424.42969,
+          "date": "2026-12-10",
+          "high": 22550.9,
+          "low": 22309.83,
+          "open": 22348.38
+        },
+        {
+          "close": 22227.41016,
+          "date": "2026-12-11",
+          "high": 22278.24,
+          "low": 21892.99,
+          "open": 22044.12
+        },
+        {
+          "close": 22332.36914,
+          "date": "2026-12-14",
+          "high": 22391.32,
+          "low": 22231.65,
+          "open": 22388.17
+        },
+        {
+          "close": 22126.35938,
+          "date": "2026-12-15",
+          "high": 22167.57,
+          "low": 22010.56,
+          "open": 22050.17
+        },
+        {
+          "close": 21956.81055,
+          "date": "2026-12-16",
+          "high": 22004.6,
+          "low": 21714.37,
+          "open": 21807.98
+        },
+        {
+          "close": 21872.66992,
+          "date": "2026-12-17",
+          "high": 21928.18,
+          "low": 21757.25,
+          "open": 21842.3
+        },
+        {
+          "close": 22006.64063,
+          "date": "2026-12-18",
+          "high": 22194.42,
+          "low": 21929.93,
+          "open": 22043.61
+        },
+        {
+          "close": 22214.80078,
+          "date": "2026-12-21",
+          "high": 22242.07,
+          "low": 22037.53,
+          "open": 22037.53
+        },
+        {
+          "close": 22230.67969,
+          "date": "2026-12-22",
+          "high": 22342.33,
+          "low": 22154.74,
+          "open": 22196.64
+        },
+        {
+          "close": 22593.49023,
+          "date": "2026-12-23",
+          "high": 22858.21,
+          "low": 22422.93,
+          "open": 22422.93
+        },
+        {
+          "close": 22697.41016,
+          "date": "2026-12-24",
+          "high": 22697.41,
+          "low": 22512.29,
+          "open": 22512.29
+        }
+      ],
+      "coverage": "original",
+      "data_status": "unverified",
+      "exchange_timezone": "Asia/Hong_Kong",
+      "expected_session_date": "2026-12-24",
+      "finality_source": "unknown",
+      "fresh_until": "2026-12-28T08:15:00Z",
+      "id": "hangseng",
+      "input_close_at": "2026-12-24T04:00:00Z",
+      "input_session_date": "2026-12-24",
+      "is_final": null,
+      "name": "恒生指数",
+      "notification_eligible": false,
+      "prediction_id": "2026-12-25T09-52-30Z-a2b60d028f73:hangseng:2026-12-24",
+      "prediction_run_id": "2026-12-25T09-52-30Z",
+      "quality_issues": [
+        "finality_unconfirmed"
+      ],
+      "reference_alert_eligible": false,
+      "risk": {
+        "continuous_rank": 0.46998663101604277,
+        "discrete_rank": 0.2781417112299465,
+        "model_signal": false,
+        "score": 0.3203475935828877
+      },
+      "session_status": "current",
+      "source_received_at": "2026-12-25T09:52:39.007425Z",
+      "target_close_at": "2026-12-28T08:00:00Z",
+      "target_open_at": "2026-12-28T01:30:00Z",
+      "target_session_date": "2026-12-28"
+    },
+    {
+      "calendar_id": "XSHG",
+      "calendar_version": "4.13.2",
+      "candles": [
+        {
+          "close": 3674.492,
+          "date": "2026-11-30",
+          "high": 3674.492,
+          "low": 3592.509,
+          "open": 3600.538
+        },
+        {
+          "close": 3653.223,
+          "date": "2026-12-01",
+          "high": 3667.177,
+          "low": 3640.415,
+          "open": 3644.201
+        },
+        {
+          "close": 3667.755,
+          "date": "2026-12-02",
+          "high": 3682.584,
+          "low": 3649.233,
+          "open": 3655.246
+        },
+        {
+          "close": 3664.021,
+          "date": "2026-12-03",
+          "high": 3673.763,
+          "low": 3649.466,
+          "open": 3657.994
+        },
+        {
+          "close": 3618.689,
+          "date": "2026-12-04",
+          "high": 3685.622,
+          "low": 3607.62,
+          "open": 3685.622
+        },
+        {
+          "close": 3600.621,
+          "date": "2026-12-07",
+          "high": 3622.399,
+          "low": 3577.999,
+          "open": 3606.137
+        },
+        {
+          "close": 3639.595,
+          "date": "2026-12-08",
+          "high": 3644.407,
+          "low": 3583.173,
+          "open": 3600.099
+        },
+        {
+          "close": 3635.071,
+          "date": "2026-12-09",
+          "high": 3644.24,
+          "low": 3613.716,
+          "open": 3630.072
+        },
+        {
+          "close": 3652.708,
+          "date": "2026-12-10",
+          "high": 3679.274,
+          "low": 3628.195,
+          "open": 3646.83
+        },
+        {
+          "close": 3629.098,
+          "date": "2026-12-11",
+          "high": 3634.015,
+          "low": 3604.432,
+          "open": 3616.703
+        },
+        {
+          "close": 3632.585,
+          "date": "2026-12-14",
+          "high": 3648.41,
+          "low": 3622.7,
+          "open": 3630.064
+        },
+        {
+          "close": 3627.564,
+          "date": "2026-12-15",
+          "high": 3642.431,
+          "low": 3615.519,
+          "open": 3615.519
+        },
+        {
+          "close": 3622.139,
+          "date": "2026-12-16",
+          "high": 3638.814,
+          "low": 3606.472,
+          "open": 3608.434
+        },
+        {
+          "close": 3616.042,
+          "date": "2026-12-17",
+          "high": 3633.414,
+          "low": 3612.022,
+          "open": 3627.656
+        },
+        {
+          "close": 3619.74,
+          "date": "2026-12-18",
+          "high": 3641.237,
+          "low": 3603.734,
+          "open": 3625.946
+        },
+        {
+          "close": 3624.261,
+          "date": "2026-12-21",
+          "high": 3635.614,
+          "low": 3613.73,
+          "open": 3613.73
+        },
+        {
+          "close": 3603.057,
+          "date": "2026-12-22",
+          "high": 3627.822,
+          "low": 3595.259,
+          "open": 3620.391
+        },
+        {
+          "close": 3578.627,
+          "date": "2026-12-23",
+          "high": 3606.91,
+          "low": 3568.367,
+          "open": 3592.745
+        },
+        {
+          "close": 3583.724,
+          "date": "2026-12-24",
+          "high": 3586.272,
+          "low": 3568.085,
+          "open": 3578.349
+        },
+        {
+          "close": 3557.737,
+          "date": "2026-12-25",
+          "high": 3600.393,
+          "low": 3555.592,
+          "open": 3577.831
+        }
+      ],
+      "coverage": "original",
+      "data_status": "unverified",
+      "exchange_timezone": "Asia/Shanghai",
+      "expected_session_date": "2026-12-25",
+      "finality_source": "unknown",
+      "fresh_until": "2026-12-28T07:15:00Z",
+      "id": "sse50",
+      "input_close_at": "2026-12-25T07:00:00Z",
+      "input_session_date": "2026-12-25",
+      "is_final": null,
+      "name": "上证指数",
+      "notification_eligible": false,
+      "prediction_id": "2026-12-25T09-52-30Z-a2b60d028f73:sse50:2026-12-25",
+      "prediction_run_id": "2026-12-25T09-52-30Z",
+      "quality_issues": [
+        "finality_unconfirmed"
+      ],
+      "reference_alert_eligible": false,
+      "risk": {
+        "continuous_rank": 0.7336229946524064,
+        "discrete_rank": 0.6205882352941177,
+        "model_signal": true,
+        "score": 0.6454558823529413
+      },
+      "session_status": "current",
+      "source_received_at": "2026-12-25T09:52:39.337993Z",
+      "target_close_at": "2026-12-28T07:00:00Z",
+      "target_open_at": "2026-12-28T01:30:00Z",
+      "target_session_date": "2026-12-28"
+    },
+    {
+      "calendar_id": "XSHG",
+      "calendar_version": "4.13.2",
+      "candles": [
+        {
+          "close": 4114.317,
+          "date": "2026-11-30",
+          "high": 4119.384,
+          "low": 4026.766,
+          "open": 4051.883
+        },
+        {
+          "close": 4082.268,
+          "date": "2026-12-01",
+          "high": 4096.17,
+          "low": 4066.61,
+          "open": 4075.399
+        },
+        {
+          "close": 4076.092,
+          "date": "2026-12-02",
+          "high": 4093.55,
+          "low": 4053.87,
+          "open": 4080.881
+        },
+        {
+          "close": 4059.932,
+          "date": "2026-12-03",
+          "high": 4075.641,
+          "low": 4045.478,
+          "open": 4058.424
+        },
+        {
+          "close": 4005.791,
+          "date": "2026-12-04",
+          "high": 4085.968,
+          "low": 3992.687,
+          "open": 4085.968
+        },
+        {
+          "close": 3994.11,
+          "date": "2026-12-07",
+          "high": 4007.484,
+          "low": 3968.618,
+          "open": 3994.773
+        },
+        {
+          "close": 4013.843,
+          "date": "2026-12-08",
+          "high": 4025.915,
+          "low": 3969.472,
+          "open": 3994.348
+        },
+        {
+          "close": 3995.848,
+          "date": "2026-12-09",
+          "high": 4004.769,
+          "low": 3981.291,
+          "open": 3999.215
+        },
+        {
+          "close": 4016.948,
+          "date": "2026-12-10",
+          "high": 4053.654,
+          "low": 3993.707,
+          "open": 4009.064
+        },
+        {
+          "close": 3989.751,
+          "date": "2026-12-11",
+          "high": 3995.909,
+          "low": 3952.369,
+          "open": 3976.231
+        },
+        {
+          "close": 3998.255,
+          "date": "2026-12-14",
+          "high": 4021.092,
+          "low": 3986.73,
+          "open": 3993.099
+        },
+        {
+          "close": 3991.326,
+          "date": "2026-12-15",
+          "high": 4002.574,
+          "low": 3976.162,
+          "open": 3976.162
+        },
+        {
+          "close": 3995.203,
+          "date": "2026-12-16",
+          "high": 4013.081,
+          "low": 3965.307,
+          "open": 3967.758
+        },
+        {
+          "close": 3992.542,
+          "date": "2026-12-17",
+          "high": 4015.229,
+          "low": 3987.807,
+          "open": 4003.412
+        },
+        {
+          "close": 3990.696,
+          "date": "2026-12-18",
+          "high": 4018.043,
+          "low": 3974.105,
+          "open": 4008.442
+        },
+        {
+          "close": 3987.456,
+          "date": "2026-12-21",
+          "high": 4007.466,
+          "low": 3984.25,
+          "open": 3989.066
+        },
+        {
+          "close": 3956.549,
+          "date": "2026-12-22",
+          "high": 3992.628,
+          "low": 3947.671,
+          "open": 3980.922
+        },
+        {
+          "close": 3929.449,
+          "date": "2026-12-23",
+          "high": 3964.733,
+          "low": 3915.95,
+          "open": 3948.952
+        },
+        {
+          "close": 3929.497,
+          "date": "2026-12-24",
+          "high": 3936.956,
+          "low": 3915.144,
+          "open": 3933.5
+        },
+        {
+          "close": 3902.842,
+          "date": "2026-12-25",
+          "high": 3945.179,
+          "low": 3900.676,
+          "open": 3918.146
+        }
+      ],
+      "coverage": "original",
+      "data_status": "unverified",
+      "exchange_timezone": "Asia/Shanghai",
+      "expected_session_date": "2026-12-25",
+      "finality_source": "unknown",
+      "fresh_until": "2026-12-28T07:15:00Z",
+      "id": "hs300",
+      "input_close_at": "2026-12-25T07:00:00Z",
+      "input_session_date": "2026-12-25",
+      "is_final": null,
+      "name": "沪深 300",
+      "notification_eligible": false,
+      "prediction_id": "2026-12-25T09-52-30Z-a2b60d028f73:hs300:2026-12-25",
+      "prediction_run_id": "2026-12-25T09-52-30Z",
+      "quality_issues": [
+        "finality_unconfirmed"
+      ],
+      "reference_alert_eligible": false,
+      "risk": {
+        "continuous_rank": 0.754879679144385,
+        "discrete_rank": 0.6661096256684492,
+        "model_signal": true,
+        "score": 0.6856390374331551
+      },
+      "session_status": "current",
+      "source_received_at": "2026-12-25T09:52:39.520614Z",
+      "target_close_at": "2026-12-28T07:00:00Z",
+      "target_open_at": "2026-12-28T01:30:00Z",
+      "target_session_date": "2026-12-28"
+    },
+    {
+      "calendar_id": "XNAS",
+      "calendar_version": "4.13.2",
+      "candles": [
+        {
+          "close": 24129.5,
+          "date": "2026-11-27",
+          "high": 24149.0859,
+          "low": 23690.5957,
+          "open": 23958.4629
+        },
+        {
+          "close": 24479.207,
+          "date": "2026-11-30",
+          "high": 24573.5898,
+          "low": 24238.2539,
+          "open": 24263.1582
+        },
+        {
+          "close": 24800.0469,
+          "date": "2026-12-01",
+          "high": 24841.7832,
+          "low": 24491.3066,
+          "open": 24566.4434
+        },
+        {
+          "close": 24689.0117,
+          "date": "2026-12-02",
+          "high": 24782.6719,
+          "low": 24551.6758,
+          "open": 24681.4746
+        },
+        {
+          "close": 24773.0195,
+          "date": "2026-12-03",
+          "high": 24865.4258,
+          "low": 24506.6152,
+          "open": 24566.8711
+        },
+        {
+          "close": 24186.7793,
+          "date": "2026-12-04",
+          "high": 24531.2168,
+          "low": 24063.1328,
+          "open": 24379.6621
+        },
+        {
+          "close": 23826.0352,
+          "date": "2026-12-07",
+          "high": 23971.6426,
+          "low": 23720.2949,
+          "open": 23920.1562
+        },
+        {
+          "close": 24026.1055,
+          "date": "2026-12-08",
+          "high": 24086.8457,
+          "low": 23804.5996,
+          "open": 23899.2715
+        },
+        {
+          "close": 24063.3828,
+          "date": "2026-12-09",
+          "high": 24159.4277,
+          "low": 23674.9766,
+          "open": 23920.4395
+        },
+        {
+          "close": 23334.3398,
+          "date": "2026-12-10",
+          "high": 24194.9219,
+          "low": 23303.293,
+          "open": 23872.0215
+        },
+        {
+          "close": 23587.9609,
+          "date": "2026-12-11",
+          "high": 23717.3848,
+          "low": 23278.0723,
+          "open": 23358.5098
+        },
+        {
+          "close": 23308.75,
+          "date": "2026-12-14",
+          "high": 23914.2188,
+          "low": 23305.498,
+          "open": 23623.1973
+        },
+        {
+          "close": 23106.4277,
+          "date": "2026-12-15",
+          "high": 23543.5234,
+          "low": 23104.1973,
+          "open": 23525.2344
+        },
+        {
+          "close": 23448.498,
+          "date": "2026-12-16",
+          "high": 23543.5215,
+          "low": 23045.1172,
+          "open": 23349.5352
+        },
+        {
+          "close": 24420.1758,
+          "date": "2026-12-17",
+          "high": 24424.7129,
+          "low": 23860.5117,
+          "open": 23881.123
+        },
+        {
+          "close": 24888.1797,
+          "date": "2026-12-18",
+          "high": 24897.0273,
+          "low": 24312.7441,
+          "open": 24399.7695
+        },
+        {
+          "close": 25017.2832,
+          "date": "2026-12-21",
+          "high": 25174.377,
+          "low": 24881.6875,
+          "open": 25069.0977
+        },
+        {
+          "close": 24745.9805,
+          "date": "2026-12-22",
+          "high": 24793.6016,
+          "low": 24559.4492,
+          "open": 24737.4062
+        },
+        {
+          "close": 25028.9629,
+          "date": "2026-12-23",
+          "high": 25039.291,
+          "low": 24659.3008,
+          "open": 24721.8281
+        },
+        {
+          "close": 25187.1504,
+          "date": "2026-12-24",
+          "high": 25258.4141,
+          "low": 25108.7188,
+          "open": 25111.0488
+        }
+      ],
+      "coverage": "original",
+      "data_status": "unverified",
+      "exchange_timezone": "America/New_York",
+      "expected_session_date": "2026-12-24",
+      "finality_source": "unknown",
+      "fresh_until": "2026-12-28T21:15:00Z",
+      "id": "nasdaq",
+      "input_close_at": "2026-12-24T18:00:00Z",
+      "input_session_date": "2026-12-24",
+      "is_final": null,
+      "name": "纳斯达克",
+      "notification_eligible": false,
+      "prediction_id": "2026-12-25T09-52-30Z-a2b60d028f73:nasdaq:2026-12-24",
+      "prediction_run_id": "2026-12-25T09-52-30Z",
+      "quality_issues": [
+        "finality_unconfirmed"
+      ],
+      "reference_alert_eligible": false,
+      "risk": {
+        "continuous_rank": 0.35628342245989303,
+        "discrete_rank": 0.09117647058823529,
+        "model_signal": false,
+        "score": 0.1495
+      },
+      "session_status": "current",
+      "source_received_at": "2026-12-25T09:52:39.785019Z",
+      "target_close_at": "2026-12-28T21:00:00Z",
+      "target_open_at": "2026-12-28T14:30:00Z",
+      "target_session_date": "2026-12-28"
+    },
+    {
+      "calendar_id": "STOXX_EUROPE",
+      "calendar_version": "stoxx-europe-2026-11-05-v1",
+      "candles": [
+        {
+          "close": 6089.21,
+          "date": "2026-11-27",
+          "high": 6098.04,
+          "low": 6029.42,
+          "open": 6029.42
+        },
+        {
+          "close": 6092.09,
+          "date": "2026-11-30",
+          "high": 6152.93,
+          "low": 6092.09,
+          "open": 6121.19
+        },
+        {
+          "close": 6138.94,
+          "date": "2026-12-01",
+          "high": 6138.94,
+          "low": 6097.09,
+          "open": 6120.49
+        },
+        {
+          "close": 6210.6,
+          "date": "2026-12-02",
+          "high": 6223.29,
+          "low": 6139.71,
+          "open": 6139.71
+        },
+        {
+          "close": 6221.02,
+          "date": "2026-12-03",
+          "high": 6234.23,
+          "low": 6181.02,
+          "open": 6205.77
+        },
+        {
+          "close": 6201.55,
+          "date": "2026-12-04",
+          "high": 6240.98,
+          "low": 6175.57,
+          "open": 6218.39
+        },
+        {
+          "close": 6188.4,
+          "date": "2026-12-07",
+          "high": 6217.9,
+          "low": 6179.84,
+          "open": 6184.07
+        },
+        {
+          "close": 6173.88,
+          "date": "2026-12-08",
+          "high": 6246.34,
+          "low": 6164.96,
+          "open": 6211.6
+        },
+        {
+          "close": 6210.31,
+          "date": "2026-12-09",
+          "high": 6230.76,
+          "low": 6173.58,
+          "open": 6191.08
+        },
+        {
+          "close": 6120.97,
+          "date": "2026-12-10",
+          "high": 6195.97,
+          "low": 6117.98,
+          "open": 6195.97
+        },
+        {
+          "close": 6075.44,
+          "date": "2026-12-11",
+          "high": 6076.77,
+          "low": 5956.32,
+          "open": 6076.77
+        },
+        {
+          "close": 6075.16,
+          "date": "2026-12-14",
+          "high": 6109.42,
+          "low": 6073.12,
+          "open": 6076.96
+        },
+        {
+          "close": 6008.31,
+          "date": "2026-12-15",
+          "high": 6068.43,
+          "low": 5999.66,
+          "open": 6068.43
+        },
+        {
+          "close": 5948.73,
+          "date": "2026-12-16",
+          "high": 6004.84,
+          "low": 5940.83,
+          "open": 6004.84
+        },
+        {
+          "close": 6051.29,
+          "date": "2026-12-17",
+          "high": 6053.98,
+          "low": 5981.62,
+          "open": 5981.62
+        },
+        {
+          "close": 6120.6,
+          "date": "2026-12-18",
+          "high": 6126.81,
+          "low": 6037.41,
+          "open": 6050.15
+        },
+        {
+          "close": 6160.27,
+          "date": "2026-12-21",
+          "high": 6177.13,
+          "low": 6125.06,
+          "open": 6125.06
+        },
+        {
+          "close": 6173.04,
+          "date": "2026-12-22",
+          "high": 6203.81,
+          "low": 6155.39,
+          "open": 6180.61
+        },
+        {
+          "close": 6241.51,
+          "date": "2026-12-23",
+          "high": 6261.96,
+          "low": 6187.53,
+          "open": 6187.53
+        },
+        {
+          "close": 6257.2,
+          "date": "2026-12-24",
+          "high": 6261.66,
+          "low": 6245.59,
+          "open": 6245.59
+        }
+      ],
+      "coverage": "experimental",
+      "data_status": "unverified",
+      "exchange_timezone": "Europe/Zurich",
+      "expected_session_date": "2026-12-24",
+      "finality_source": "unknown",
+      "fresh_until": "2026-12-28T17:15:00Z",
+      "id": "stoxx50",
+      "input_close_at": "2026-12-24T17:00:00Z",
+      "input_session_date": "2026-12-24",
+      "is_final": null,
+      "name": "欧洲 STOXX 50",
+      "notification_eligible": false,
+      "prediction_id": "2026-12-25T09-52-30Z-a2b60d028f73:stoxx50:2026-12-24",
+      "prediction_run_id": "2026-12-25T09-52-30Z",
+      "quality_issues": [
+        "finality_unconfirmed"
+      ],
+      "reference_alert_eligible": false,
+      "risk": {
+        "continuous_rank": 0.49024064171122994,
+        "discrete_rank": 0.14378342245989303,
+        "model_signal": false,
+        "score": 0.22000401069518716
+      },
+      "session_status": "current",
+      "source_received_at": "2026-12-25T09:52:41.848702Z",
+      "target_close_at": "2026-12-28T17:00:00Z",
+      "target_open_at": "2026-12-28T08:00:00Z",
+      "target_session_date": "2026-12-28"
+    },
+    {
+      "calendar_id": "XTSE",
+      "calendar_version": "4.13.2",
+      "candles": [
+        {
+          "close": 34839.87,
+          "date": "2026-11-27",
+          "high": 34877.81,
+          "low": 34648.9,
+          "open": 34734.66
+        },
+        {
+          "close": 34950.81,
+          "date": "2026-11-30",
+          "high": 34970.86,
+          "low": 34731.61,
+          "open": 34790.99
+        },
+        {
+          "close": 34991.76,
+          "date": "2026-12-01",
+          "high": 35121.62,
+          "low": 34880.06,
+          "open": 35037.76
+        },
+        {
+          "close": 35408.14,
+          "date": "2026-12-02",
+          "high": 35460.72,
+          "low": 35083.43,
+          "open": 35126.85
+        },
+        {
+          "close": 35471.63,
+          "date": "2026-12-03",
+          "high": 35485.79,
+          "low": 35250.69,
+          "open": 35254.24
+        },
+        {
+          "close": 35458.83,
+          "date": "2026-12-04",
+          "high": 35614.8,
+          "low": 35409.99,
+          "open": 35486.34
+        },
+        {
+          "close": 35298.12,
+          "date": "2026-12-07",
+          "high": 35673.9,
+          "low": 35230.52,
+          "open": 35455.32
+        },
+        {
+          "close": 35425.11,
+          "date": "2026-12-08",
+          "high": 35471.87,
+          "low": 35193.94,
+          "open": 35353.3
+        },
+        {
+          "close": 35679.24,
+          "date": "2026-12-09",
+          "high": 35741.22,
+          "low": 35345.51,
+          "open": 35447.55
+        },
+        {
+          "close": 34845.65,
+          "date": "2026-12-10",
+          "high": 35538.8,
+          "low": 34826.74,
+          "open": 35416.84
+        },
+        {
+          "close": 34711.97,
+          "date": "2026-12-11",
+          "high": 34901.58,
+          "low": 34512.26,
+          "open": 34749.82
+        },
+        {
+          "close": 34393.97,
+          "date": "2026-12-14",
+          "high": 34766.01,
+          "low": 34389.84,
+          "open": 34710.78
+        },
+        {
+          "close": 34220.9,
+          "date": "2026-12-15",
+          "high": 34547.82,
+          "low": 34212.59,
+          "open": 34385.21
+        },
+        {
+          "close": 34241.1,
+          "date": "2026-12-16",
+          "high": 34316.52,
+          "low": 33899.4,
+          "open": 34090.41
+        },
+        {
+          "close": 34530.09,
+          "date": "2026-12-17",
+          "high": 34646.54,
+          "low": 34243.42,
+          "open": 34295.57
+        },
+        {
+          "close": 34779.31,
+          "date": "2026-12-18",
+          "high": 34945.42,
+          "low": 34446.75,
+          "open": 34446.75
+        },
+        {
+          "close": 34956.56,
+          "date": "2026-12-21",
+          "high": 34956.6,
+          "low": 34702.84,
+          "open": 34833.17
+        },
+        {
+          "close": 34952.24,
+          "date": "2026-12-22",
+          "high": 35051.7,
+          "low": 34816.09,
+          "open": 34883.31
+        },
+        {
+          "close": 35274.84,
+          "date": "2026-12-23",
+          "high": 35322.9,
+          "low": 34981.54,
+          "open": 34981.54
+        },
+        {
+          "close": 35460.25,
+          "date": "2026-12-24",
+          "high": 35546.96,
+          "low": 35347.62,
+          "open": 35377.86
+        }
+      ],
+      "coverage": "experimental",
+      "data_status": "unverified",
+      "exchange_timezone": "America/Toronto",
+      "expected_session_date": "2026-12-24",
+      "finality_source": "unknown",
+      "fresh_until": "2026-12-29T21:15:00Z",
+      "id": "tsx",
+      "input_close_at": "2026-12-24T18:00:00Z",
+      "input_session_date": "2026-12-24",
+      "is_final": null,
+      "name": "加拿大 TSX",
+      "notification_eligible": false,
+      "prediction_id": "2026-12-25T09-52-30Z-a2b60d028f73:tsx:2026-12-24",
+      "prediction_run_id": "2026-12-25T09-52-30Z",
+      "quality_issues": [
+        "finality_unconfirmed"
+      ],
+      "reference_alert_eligible": false,
+      "risk": {
+        "continuous_rank": 0.42459893048128344,
+        "discrete_rank": 0.16510695187165775,
+        "model_signal": false,
+        "score": 0.2221951871657754
+      },
+      "session_status": "current",
+      "source_received_at": "2026-12-25T09:52:43.028882Z",
+      "target_close_at": "2026-12-29T21:00:00Z",
+      "target_open_at": "2026-12-29T14:30:00Z",
+      "target_session_date": "2026-12-29"
+    },
+    {
+      "calendar_id": "BVMF",
+      "calendar_version": "4.13.2",
+      "candles": [
+        {
+          "close": 176799.84,
+          "date": "2026-11-26",
+          "high": 177024.45,
+          "low": 166695.79,
+          "open": 166698.56
+        },
+        {
+          "close": 176573.35,
+          "date": "2026-11-27",
+          "high": 183625.66,
+          "low": 175898.8,
+          "open": 176813.92
+        },
+        {
+          "close": 178348.24,
+          "date": "2026-11-30",
+          "high": 178847.75,
+          "low": 176621.48,
+          "open": 176621.59
+        },
+        {
+          "close": 174631.18,
+          "date": "2026-12-01",
+          "high": 178968.67,
+          "low": 174616.41,
+          "open": 178287.59
+        },
+        {
+          "close": 172625.31,
+          "date": "2026-12-02",
+          "high": 174985.0,
+          "low": 172625.31,
+          "open": 174636.74
+        },
+        {
+          "close": 170703.08,
+          "date": "2026-12-03",
+          "high": 173116.72,
+          "low": 169997.65,
+          "open": 172622.25
+        },
+        {
+          "close": 170284.48,
+          "date": "2026-12-04",
+          "high": 171915.71,
+          "low": 170157.79,
+          "open": 170695.18
+        },
+        {
+          "close": 168866.78,
+          "date": "2026-12-07",
+          "high": 172277.48,
+          "low": 168363.23,
+          "open": 170334.57
+        },
+        {
+          "close": 167726.17,
+          "date": "2026-12-08",
+          "high": 168823.88,
+          "low": 166411.32,
+          "open": 168823.88
+        },
+        {
+          "close": 168112.33,
+          "date": "2026-12-09",
+          "high": 169547.96,
+          "low": 167039.46,
+          "open": 167726.17
+        },
+        {
+          "close": 165566.43,
+          "date": "2026-12-10",
+          "high": 168111.43,
+          "low": 164871.33,
+          "open": 168111.43
+        },
+        {
+          "close": 165174.38,
+          "date": "2026-12-11",
+          "high": 166708.99,
+          "low": 164996.29,
+          "open": 165613.43
+        },
+        {
+          "close": 163550.43,
+          "date": "2026-12-14",
+          "high": 165145.05,
+          "low": 163294.22,
+          "open": 165145.05
+        },
+        {
+          "close": 162465.66,
+          "date": "2026-12-15",
+          "high": 164703.35,
+          "low": 162465.66,
+          "open": 163550.43
+        },
+        {
+          "close": 163610.0,
+          "date": "2026-12-16",
+          "high": 164439.08,
+          "low": 162382.35,
+          "open": 162465.66
+        },
+        {
+          "close": 165026.19,
+          "date": "2026-12-17",
+          "high": 165829.29,
+          "low": 163644.15,
+          "open": 163644.15
+        },
+        {
+          "close": 165061.41,
+          "date": "2026-12-18",
+          "high": 165255.08,
+          "low": 163721.63,
+          "open": 165024.98
+        },
+        {
+          "close": 167388.4,
+          "date": "2026-12-21",
+          "high": 167786.26,
+          "low": 165210.65,
+          "open": 165288.57
+        },
+        {
+          "close": 165944.87,
+          "date": "2026-12-22",
+          "high": 167336.46,
+          "low": 164591.9,
+          "open": 167336.46
+        },
+        {
+          "close": 166987.43,
+          "date": "2026-12-23",
+          "high": 167098.37,
+          "low": 165299.13,
+          "open": 165946.42
+        }
+      ],
+      "coverage": "experimental",
+      "data_status": "unverified",
+      "exchange_timezone": "America/Sao_Paulo",
+      "expected_session_date": "2026-12-23",
+      "finality_source": "unknown",
+      "fresh_until": "2026-12-28T21:15:00Z",
+      "id": "bovespa",
+      "input_close_at": "2026-12-23T21:00:00Z",
+      "input_session_date": "2026-12-23",
+      "is_final": null,
+      "name": "巴西 BOVESPA",
+      "notification_eligible": false,
+      "prediction_id": "2026-12-25T09-52-30Z-a2b60d028f73:bovespa:2026-12-23",
+      "prediction_run_id": "2026-12-25T09-52-30Z",
+      "quality_issues": [
+        "finality_unconfirmed"
+      ],
+      "reference_alert_eligible": false,
+      "risk": {
+        "continuous_rank": 0.3598930481283422,
+        "discrete_rank": 0.3260695187165775,
+        "model_signal": false,
+        "score": 0.33351069518716575
+      },
+      "session_status": "current",
+      "source_received_at": "2026-12-25T09:52:44.195133Z",
+      "target_close_at": "2026-12-28T21:00:00Z",
+      "target_open_at": "2026-12-28T13:00:00Z",
+      "target_session_date": "2026-12-28"
+    },
+    {
+      "calendar_id": "XKRX",
+      "calendar_version": "4.13.2",
+      "candles": [
+        {
+          "close": 4915.68,
+          "date": "2026-11-27",
+          "high": 4922.94,
+          "low": 4682.43,
+          "open": 4728.8
+        },
+        {
+          "close": 5221.17,
+          "date": "2026-11-30",
+          "high": 5221.17,
+          "low": 5012.87,
+          "open": 5012.87
+        },
+        {
+          "close": 5284.58,
+          "date": "2026-12-01",
+          "high": 5393.06,
+          "low": 5220.55,
+          "open": 5275.4
+        },
+        {
+          "close": 5348.86,
+          "date": "2026-12-02",
+          "high": 5461.1,
+          "low": 5307.91,
+          "open": 5383.17
+        },
+        {
+          "close": 5518.27,
+          "date": "2026-12-03",
+          "high": 5548.02,
+          "low": 5351.82,
+          "open": 5355.54
+        },
+        {
+          "close": 5241.55,
+          "date": "2026-12-04",
+          "high": 5682.55,
+          "low": 5226.87,
+          "open": 5619.51
+        },
+        {
+          "close": 5223.94,
+          "date": "2026-12-07",
+          "high": 5341.44,
+          "low": 5128.12,
+          "open": 5341.38
+        },
+        {
+          "close": 5328.41,
+          "date": "2026-12-08",
+          "high": 5328.41,
+          "low": 5105.98,
+          "open": 5113.64
+        },
+        {
+          "close": 5260.88,
+          "date": "2026-12-09",
+          "high": 5309.76,
+          "low": 5227.81,
+          "open": 5241.31
+        },
+        {
+          "close": 5351.09,
+          "date": "2026-12-10",
+          "high": 5445.97,
+          "low": 5292.49,
+          "open": 5424.23
+        },
+        {
+          "close": 5064.32,
+          "date": "2026-12-11",
+          "high": 5192.66,
+          "low": 5064.08,
+          "open": 5139.76
+        },
+        {
+          "close": 5131.24,
+          "date": "2026-12-14",
+          "high": 5192.72,
+          "low": 5115.62,
+          "open": 5163.16
+        },
+        {
+          "close": 5010.04,
+          "date": "2026-12-15",
+          "high": 5105.4,
+          "low": 4899.99,
+          "open": 5105.12
+        },
+        {
+          "close": 5039.69,
+          "date": "2026-12-16",
+          "high": 5079.62,
+          "low": 4862.12,
+          "open": 4883.31
+        },
+        {
+          "close": 5153.66,
+          "date": "2026-12-17",
+          "high": 5192.3,
+          "low": 5103.24,
+          "open": 5192.3
+        },
+        {
+          "close": 5150.48,
+          "date": "2026-12-18",
+          "high": 5236.44,
+          "low": 5113.76,
+          "open": 5145.57
+        },
+        {
+          "close": 5290.3398,
+          "date": "2026-12-21",
+          "high": 5305.79,
+          "low": 5156.0298,
+          "open": 5212.9399
+        },
+        {
+          "close": 5173.4102,
+          "date": "2026-12-22",
+          "high": 5289.79,
+          "low": 5152.4902,
+          "open": 5261.6299
+        },
+        {
+          "close": 5223.4399,
+          "date": "2026-12-23",
+          "high": 5312.77,
+          "low": 5177.4902,
+          "open": 5200.6401
+        },
+        {
+          "close": 5246.4302,
+          "date": "2026-12-24",
+          "high": 5297.6001,
+          "low": 5230.48,
+          "open": 5293.3198
+        }
+      ],
+      "coverage": "experimental",
+      "data_status": "unverified",
+      "exchange_timezone": "Asia/Seoul",
+      "expected_session_date": "2026-12-24",
+      "finality_source": "unknown",
+      "fresh_until": "2026-12-28T06:45:00Z",
+      "id": "kospi",
+      "input_close_at": "2026-12-24T06:30:00Z",
+      "input_session_date": "2026-12-24",
+      "is_final": null,
+      "name": "韩国 KOSPI",
+      "notification_eligible": false,
+      "prediction_id": "2026-12-25T09-52-30Z-a2b60d028f73:kospi:2026-12-24",
+      "prediction_run_id": "2026-12-25T09-52-30Z",
+      "quality_issues": [
+        "finality_unconfirmed"
+      ],
+      "reference_alert_eligible": false,
+      "risk": {
+        "continuous_rank": 0.3221256684491979,
+        "discrete_rank": 0.48262032085561496,
+        "model_signal": false,
+        "score": 0.44731149732620323
+      },
+      "session_status": "current",
+      "source_received_at": "2026-12-25T09:52:45.362891Z",
+      "target_close_at": "2026-12-28T06:30:00Z",
+      "target_open_at": "2026-12-28T00:00:00Z",
+      "target_session_date": "2026-12-28"
+    },
+    {
+      "calendar_id": "XBOM",
+      "calendar_version": "4.13.2",
+      "candles": [
+        {
+          "close": 83339.26,
+          "date": "2026-11-27",
+          "high": 84286.18,
+          "low": 83208.33,
+          "open": 84093.24
+        },
+        {
+          "close": 85021.02,
+          "date": "2026-11-30",
+          "high": 85021.02,
+          "low": 83767.0,
+          "open": 83979.03
+        },
+        {
+          "close": 84483.08,
+          "date": "2026-12-01",
+          "high": 84982.23,
+          "low": 84231.87,
+          "open": 84897.32
+        },
+        {
+          "close": 83630.69,
+          "date": "2026-12-02",
+          "high": 84122.1,
+          "low": 83215.06,
+          "open": 84075.98
+        },
+        {
+          "close": 83367.37,
+          "date": "2026-12-03",
+          "high": 84176.95,
+          "low": 83001.21,
+          "open": 84133.8
+        },
+        {
+          "close": 83796.94,
+          "date": "2026-12-04",
+          "high": 84178.36,
+          "low": 82962.25,
+          "open": 83683.07
+        },
+        {
+          "close": 84478.13,
+          "date": "2026-12-07",
+          "high": 84505.04,
+          "low": 83694.59,
+          "open": 83941.63
+        },
+        {
+          "close": 84406.94,
+          "date": "2026-12-08",
+          "high": 85230.97,
+          "low": 84325.91,
+          "open": 84438.34
+        },
+        {
+          "close": 84512.45,
+          "date": "2026-12-09",
+          "high": 84925.69,
+          "low": 84222.16,
+          "open": 84692.28
+        },
+        {
+          "close": 83839.77,
+          "date": "2026-12-10",
+          "high": 84804.73,
+          "low": 83792.71,
+          "open": 84600.51
+        },
+        {
+          "close": 84605.19,
+          "date": "2026-12-11",
+          "high": 84708.39,
+          "low": 83317.45,
+          "open": 83547.4
+        },
+        {
+          "close": 84602.55,
+          "date": "2026-12-14",
+          "high": 84980.45,
+          "low": 84098.32,
+          "open": 84916.24
+        },
+        {
+          "close": 84459.91,
+          "date": "2026-12-15",
+          "high": 84984.44,
+          "low": 84212.8,
+          "open": 84907.71
+        },
+        {
+          "close": 83537.32,
+          "date": "2026-12-16",
+          "high": 84334.64,
+          "low": 83449.81,
+          "open": 84124.57
+        },
+        {
+          "close": 83586.55,
+          "date": "2026-12-17",
+          "high": 83669.79,
+          "low": 82946.72,
+          "open": 83407.57
+        },
+        {
+          "close": 83654.3984,
+          "date": "2026-12-18",
+          "high": 83987.2969,
+          "low": 83170.2188,
+          "open": 83694.2734
+        },
+        {
+          "close": 83277.8203,
+          "date": "2026-12-21",
+          "high": 83802.1719,
+          "low": 83109.1406,
+          "open": 83613.8906
+        },
+        {
+          "close": 82831.5625,
+          "date": "2026-12-22",
+          "high": 83375.7188,
+          "low": 82152.7109,
+          "open": 83191.1563
+        },
+        {
+          "close": 82965.3281,
+          "date": "2026-12-23",
+          "high": 83070.5469,
+          "low": 82347.3125,
+          "open": 82779.0
+        },
+        {
+          "close": 82179.2031,
+          "date": "2026-12-24",
+          "high": 82998.6563,
+          "low": 82102.5469,
+          "open": 82990.5703
+        }
+      ],
+      "coverage": "experimental",
+      "data_status": "unverified",
+      "exchange_timezone": "Asia/Kolkata",
+      "expected_session_date": "2026-12-24",
+      "finality_source": "unknown",
+      "fresh_until": "2026-12-28T10:15:00Z",
+      "id": "sensex",
+      "input_close_at": "2026-12-24T10:00:00Z",
+      "input_session_date": "2026-12-24",
+      "is_final": null,
+      "name": "印度 SENSEX",
+      "notification_eligible": false,
+      "prediction_id": "2026-12-25T09-52-30Z-a2b60d028f73:sensex:2026-12-24",
+      "prediction_run_id": "2026-12-25T09-52-30Z",
+      "quality_issues": [
+        "finality_unconfirmed"
+      ],
+      "reference_alert_eligible": false,
+      "risk": {
+        "continuous_rank": 0.7629010695187166,
+        "discrete_rank": 0.3303475935828877,
+        "model_signal": false,
+        "score": 0.42550935828877
+      },
+      "session_status": "current",
+      "source_received_at": "2026-12-25T09:52:48.597669Z",
+      "target_close_at": "2026-12-28T10:00:00Z",
+      "target_open_at": "2026-12-28T03:45:00Z",
+      "target_session_date": "2026-12-28"
+    },
+    {
+      "calendar_id": "XASX",
+      "calendar_version": "4.13.2",
+      "candles": [
+        {
+          "close": 8833.6,
+          "date": "2026-11-27",
+          "high": 8839.6,
+          "low": 8758.9,
+          "open": 8763.8
+        },
+        {
+          "close": 8929.0,
+          "date": "2026-11-30",
+          "high": 8943.8,
+          "low": 8833.6,
+          "open": 8833.6
+        },
+        {
+          "close": 8998.2,
+          "date": "2026-12-01",
+          "high": 9024.0,
+          "low": 8925.7,
+          "open": 8929.0
+        },
+        {
+          "close": 9066.1,
+          "date": "2026-12-02",
+          "high": 9080.4,
+          "low": 8998.2,
+          "open": 8998.2
+        },
+        {
+          "close": 9121.6,
+          "date": "2026-12-03",
+          "high": 9160.5,
+          "low": 9066.1,
+          "open": 9066.1
+        },
+        {
+          "close": 9161.9,
+          "date": "2026-12-04",
+          "high": 9194.8,
+          "low": 9121.6,
+          "open": 9121.6
+        },
+        {
+          "close": 9142.1,
+          "date": "2026-12-07",
+          "high": 9200.1,
+          "low": 9142.0,
+          "open": 9198.4
+        },
+        {
+          "close": 9135.8,
+          "date": "2026-12-08",
+          "high": 9175.1,
+          "low": 9128.6,
+          "open": 9142.1
+        },
+        {
+          "close": 9084.4,
+          "date": "2026-12-09",
+          "high": 9135.8,
+          "low": 9077.5,
+          "open": 9135.8
+        },
+        {
+          "close": 9096.5,
+          "date": "2026-12-10",
+          "high": 9137.4,
+          "low": 9084.4,
+          "open": 9084.4
+        },
+        {
+          "close": 8874.8,
+          "date": "2026-12-11",
+          "high": 9096.5,
+          "low": 8874.1,
+          "open": 9096.5
+        },
+        {
+          "close": 8865.7,
+          "date": "2026-12-14",
+          "high": 8909.2,
+          "low": 8846.4,
+          "open": 8874.8
+        },
+        {
+          "close": 8838.3,
+          "date": "2026-12-15",
+          "high": 8865.7,
+          "low": 8806.9,
+          "open": 8865.7
+        },
+        {
+          "close": 8721.8,
+          "date": "2026-12-16",
+          "high": 8838.3,
+          "low": 8685.9,
+          "open": 8838.3
+        },
+        {
+          "close": 8724.4,
+          "date": "2026-12-17",
+          "high": 8782.1,
+          "low": 8721.8,
+          "open": 8721.8
+        },
+        {
+          "close": 8788.3,
+          "date": "2026-12-18",
+          "high": 8799.1,
+          "low": 8724.4,
+          "open": 8724.4
+        },
+        {
+          "close": 8875.3,
+          "date": "2026-12-21",
+          "high": 8875.3,
+          "low": 8788.3,
+          "open": 8788.3
+        },
+        {
+          "close": 8890.6,
+          "date": "2026-12-22",
+          "high": 8921.4,
+          "low": 8872.0,
+          "open": 8875.3
+        },
+        {
+          "close": 8968.5,
+          "date": "2026-12-23",
+          "high": 9003.1,
+          "low": 8890.6,
+          "open": 8890.6
+        },
+        {
+          "close": 9026.9,
+          "date": "2026-12-24",
+          "high": 9041.0,
+          "low": 8968.5,
+          "open": 8968.5
+        }
+      ],
+      "coverage": "experimental",
+      "data_status": "unverified",
+      "exchange_timezone": "Australia/Sydney",
+      "expected_session_date": "2026-12-24",
+      "finality_source": "unknown",
+      "fresh_until": "2026-12-29T05:15:00Z",
+      "id": "asx200",
+      "input_close_at": "2026-12-24T03:10:00Z",
+      "input_session_date": "2026-12-24",
+      "is_final": null,
+      "name": "澳洲 ASX 200",
+      "notification_eligible": false,
+      "prediction_id": "2026-12-25T09-52-30Z-a2b60d028f73:asx200:2026-12-24",
+      "prediction_run_id": "2026-12-25T09-52-30Z",
+      "quality_issues": [
+        "finality_unconfirmed"
+      ],
+      "reference_alert_eligible": false,
+      "risk": {
+        "continuous_rank": 0.4873663101604278,
+        "discrete_rank": 0.14378342245989303,
+        "model_signal": false,
+        "score": 0.21937165775401068
+      },
+      "session_status": "current",
+      "source_received_at": "2026-12-25T09:52:49.755301Z",
+      "target_close_at": "2026-12-29T05:00:00Z",
+      "target_open_at": "2026-12-28T23:00:00Z",
+      "target_session_date": "2026-12-29"
+    }
+  ],
+  "model": {
+    "continuous_weight": 0.22,
+    "decision_threshold": 0.52713369,
+    "discrete_weight": 0.78,
+    "id": "septoken-cont2337-disc5337-v1",
+    "input_feature_order": [
+      "open",
+      "close",
+      "high",
+      "low"
+    ],
+    "lookback": 10,
+    "score_kind": "weighted_validation_rank"
+  },
+  "performance": {
+    "baseline": {
+      "hits": 2141,
+      "period_end": "2024-12-31",
+      "period_start": "2019-01-01",
+      "rate": 0.1431149732620321,
+      "samples": 14960
+    },
+    "evaluable_predictions": 806,
+    "evaluation_end_date": "2026-12-25",
+    "evaluation_start_date": "2026-09-30",
+    "event": "next_session_return_lt_minus_0_01",
+    "excluded_counts": {
+      "target_not_closed": 16
+    },
+    "generated_at": "2026-12-25T09:53:01.310048Z",
+    "is_prospective": false,
+    "method": "latest_per_input_session_next_exchange_close",
+    "paths": [
+      {
+        "id": "fused",
+        "thresholds": [
+          {
+            "hit_count": 83,
+            "hit_rate": 0.24924924924924924,
+            "signal_count": 333,
+            "threshold": 0.7
+          },
+          {
+            "hit_count": 72,
+            "hit_rate": 0.25263157894736843,
+            "signal_count": 285,
+            "threshold": 0.75
+          },
+          {
+            "hit_count": 45,
+            "hit_rate": 0.22727272727272727,
+            "signal_count": 198,
+            "threshold": 0.8
+          },
+          {
+            "hit_count": 28,
+            "hit_rate": 0.2014388489208633,
+            "signal_count": 139,
+            "threshold": 0.85
+          }
+        ]
+      },
+      {
+        "id": "continuous",
+        "thresholds": [
+          {
+            "hit_count": 63,
+            "hit_rate": 0.2135593220338983,
+            "signal_count": 295,
+            "threshold": 0.7
+          },
+          {
+            "hit_count": 53,
+            "hit_rate": 0.20866141732283464,
+            "signal_count": 254,
+            "threshold": 0.75
+          },
+          {
+            "hit_count": 43,
+            "hit_rate": 0.19282511210762332,
+            "signal_count": 223,
+            "threshold": 0.8
+          },
+          {
+            "hit_count": 36,
+            "hit_rate": 0.2,
+            "signal_count": 180,
+            "threshold": 0.85
+          }
+        ]
+      },
+      {
+        "id": "discrete",
+        "thresholds": [
+          {
+            "hit_count": 95,
+            "hit_rate": 0.25,
+            "signal_count": 380,
+            "threshold": 0.7
+          },
+          {
+            "hit_count": 83,
+            "hit_rate": 0.25382262996941896,
+            "signal_count": 327,
+            "threshold": 0.75
+          },
+          {
+            "hit_count": 66,
+            "hit_rate": 0.2578125,
+            "signal_count": 256,
+            "threshold": 0.8
+          },
+          {
+            "hit_count": 53,
+            "hit_rate": 0.24882629107981222,
+            "signal_count": 213,
+            "threshold": 0.85
+          }
+        ]
+      }
+    ],
+    "schema_version": 1,
+    "source_run_id": "2026-12-25T09-52-30Z",
+    "unique_predictions": 822
+  },
+  "published_at": "2026-12-25T09:53:08.617013Z",
+  "release_seq": 102,
+  "schema_version": 1,
+  "snapshot_id": "2026-12-25T09-52-30Z-a2b60d028f73",
+  "source_output_sha256": "a2b60d028f737ac59e45710eb424b84c624f235a2d3d597ce0359234dde24508",
+  "source_run_id": "2026-12-25T09-52-30Z"
+}
