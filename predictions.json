@@ -1,10 +1,10 @@
 {
-  "run_id": "2026-12-27T09-48-04Z",
-  "updated_at": "2026-12-27 09:48 UTC",
+  "run_id": "2026-12-28T01-04-40Z",
+  "updated_at": "2026-12-28 01:04 UTC",
   "model_version": "Continuous 22% + Discrete 78% · Seeds 2337 / 5337",
   "threshold": 0.52713369,
-  "generation_started_at": "2026-12-27T09:48:04.780218Z",
-  "generated_at": "2026-12-27T09:48:25.736645Z",
+  "generation_started_at": "2026-12-28T01:04:40.297678Z",
+  "generated_at": "2026-12-28T01:04:56.001462Z",
   "markets": [
     {
       "id": "sp500",
@@ -160,7 +160,7 @@
           "low": 7393.8701
         }
       ],
-      "source_received_at": "2026-12-27T09:48:08.471816Z",
+      "source_received_at": "2026-12-28T01:04:42.317679Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -318,7 +318,7 @@
           "low": 50223.4688
         }
       ],
-      "source_received_at": "2026-12-27T09:48:09.447402Z",
+      "source_received_at": "2026-12-28T01:04:42.774172Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -476,7 +476,7 @@
           "low": 26116.01
         }
       ],
-      "source_received_at": "2026-12-27T09:48:10.342093Z",
+      "source_received_at": "2026-12-28T01:04:43.802772Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -634,7 +634,7 @@
           "low": 10905.14
         }
       ],
-      "source_received_at": "2026-12-27T09:48:11.067694Z",
+      "source_received_at": "2026-12-28T01:04:44.505807Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -792,7 +792,7 @@
           "low": 8368.05
         }
       ],
-      "source_received_at": "2026-12-27T09:48:12.002029Z",
+      "source_received_at": "2026-12-28T01:04:45.222292Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -950,7 +950,7 @@
           "low": 60153.62
         }
       ],
-      "source_received_at": "2026-12-27T09:48:12.889819Z",
+      "source_received_at": "2026-12-28T01:04:46.143576Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -1108,7 +1108,7 @@
           "low": 22512.29
         }
       ],
-      "source_received_at": "2026-12-27T09:48:13.174354Z",
+      "source_received_at": "2026-12-28T01:04:46.529995Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -1266,7 +1266,7 @@
           "low": 3555.592
         }
       ],
-      "source_received_at": "2026-12-27T09:48:13.843723Z",
+      "source_received_at": "2026-12-28T01:04:46.959007Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -1424,7 +1424,7 @@
           "low": 3900.676
         }
       ],
-      "source_received_at": "2026-12-27T09:48:14.365515Z",
+      "source_received_at": "2026-12-28T01:04:47.569927Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -1582,7 +1582,7 @@
           "low": 25108.7188
         }
       ],
-      "source_received_at": "2026-12-27T09:48:14.659425Z",
+      "source_received_at": "2026-12-28T01:04:47.948736Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -1740,7 +1740,7 @@
           "low": 6245.59
         }
       ],
-      "source_received_at": "2026-12-27T09:48:15.344389Z",
+      "source_received_at": "2026-12-28T01:04:49.237367Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -1898,7 +1898,7 @@
           "low": 35347.62
         }
       ],
-      "source_received_at": "2026-12-27T09:48:16.312546Z",
+      "source_received_at": "2026-12-28T01:04:50.140430Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -2056,7 +2056,7 @@
           "low": 165299.13
         }
       ],
-      "source_received_at": "2026-12-27T09:48:17.300517Z",
+      "source_received_at": "2026-12-28T01:04:50.863371Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -2187,10 +2187,10 @@
         },
         {
           "date": "2026-12-21",
-          "open": 5212.9399,
-          "close": 5290.3398,
+          "open": 5212.94,
+          "close": 5290.34,
           "high": 5305.79,
-          "low": 5156.0298
+          "low": 5156.03
         },
         {
           "date": "2026-12-22",
@@ -2214,7 +2214,7 @@
           "low": 5230.48
         }
       ],
-      "source_received_at": "2026-12-27T09:48:18.717229Z",
+      "source_received_at": "2026-12-28T01:04:51.820881Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -2372,7 +2372,7 @@
           "low": 82102.5469
         }
       ],
-      "source_received_at": "2026-12-27T09:48:23.481624Z",
+      "source_received_at": "2026-12-28T01:04:53.964130Z",
       "is_final": null,
       "quality_issues": []
     },
@@ -2530,7 +2530,7 @@
           "low": 8968.5
         }
       ],
-      "source_received_at": "2026-12-27T09:48:24.862883Z",
+      "source_received_at": "2026-12-28T01:04:54.878696Z",
       "is_final": null,
       "quality_issues": []
     }
@@ -2586,8 +2586,8 @@
     ],
     "path_comparison": {
       "schema_version": 1,
-      "source_run_id": "2026-12-27T09-48-04Z",
-      "generated_at": "2026-12-27T09:48:35.047178Z",
+      "source_run_id": "2026-12-28T01-04-40Z",
+      "generated_at": "2026-12-28T01:05:06.163394Z",
       "event": "next_session_return_lt_minus_0_01",
       "is_prospective": false,
       "method": "latest_per_input_session_next_exchange_close",
