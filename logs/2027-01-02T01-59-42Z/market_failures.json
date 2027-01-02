@@ -1,0 +1,8 @@
+{
+  "sensex": {
+    "stage": "source",
+    "error_type": "ValueError",
+    "error": "Invalid OHLC in model input; refusing to silently use an older row: [{\"date\": \"2027-01-01\", \"open\": \"82051.0234\", \"close\": \"0.0\", \"high\": \"82373.7031\", \"low\": \"81782.6563\"}]",
+    "failed_at": "2027-01-02T01:59:59.023202Z"
+  }
+}
